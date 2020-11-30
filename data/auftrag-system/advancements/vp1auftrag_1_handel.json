@@ -1,0 +1,19 @@
+{
+  "display":
+  {
+    "icon":
+    {
+      "item":"minecraft:rose_bush"
+    },
+    "title":"Rosensträucher",
+    "frame":"challenge",
+    "description":"Übergib Ralf die Rosensträucher."
+  },
+  "parent":"auftrag-system:vp1auftrag_1_rosenstrauch",
+  "criteria": {
+    "Kriterium":
+		{
+			"trigger":"minecraft:impossible"
+		}
+  }
+}

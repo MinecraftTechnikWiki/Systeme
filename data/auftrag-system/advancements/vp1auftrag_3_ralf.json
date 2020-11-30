@@ -1,0 +1,20 @@
+{
+	"display":
+	{
+		"icon":
+		{
+			"item":"minecraft:shears"
+		},
+		"title":"Sprich mit Ralf!",
+		"frame":"task",
+		"description":"Erhalte von Ralf die Schere."
+	},
+	"parent":"auftrag-system:vp1auftrag_3_schafe",
+	"criteria":
+	{
+		"Kriterium":
+		{
+			"trigger":"minecraft:impossible"
+		}
+	}
+}

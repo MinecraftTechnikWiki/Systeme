@@ -1,0 +1,34 @@
+{
+  "rewards": {
+    "function": "auftrag-system:vp1auftrag_2_ralf_nahrung"
+  },
+  "parent":"auftrag-system:vp1auftrag_2_ralf_anbau",
+  "criteria": {
+      "requirement1": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "item": "minecraft:wheat"
+            }
+          ]
+        }
+      },
+      "requirement2": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "item": "minecraft:beetroot"
+            }
+          ]
+        }
+      }
+    },
+    "requirements": [
+        [
+        "requirement1",
+        "requirement2"
+      ]
+    ]
+}

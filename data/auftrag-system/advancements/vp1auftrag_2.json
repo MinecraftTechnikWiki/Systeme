@@ -1,0 +1,20 @@
+{
+	"display":
+	{
+		"icon":
+		{
+			"item":"minecraft:anvil"
+		},
+		"title":"2. Auftrag!",
+		"frame":"task",
+		"description":"Finde Klaus den Schmied und sprich mit ihm."
+	},
+	"parent":"auftrag-system:vp1auftrag",
+	"criteria":
+	{
+		"Kriterium":
+		{
+			"trigger":"minecraft:impossible"
+		}
+	}
+}

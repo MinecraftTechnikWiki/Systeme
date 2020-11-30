@@ -1,0 +1,20 @@
+{
+	"display":
+	{
+		"icon":
+		{
+			"item":"minecraft:leather_chestplate"
+		},
+		"title":"Stoffrüstung geht wandern!",
+		"frame":"task",
+		"description":"Nimm die Stoffkleidung mit zu Klaus."
+	},
+	"parent":"auftrag-system:vp1auftrag_3_schafe",
+	"criteria":
+	{
+		"Kriterium":
+		{
+			"trigger":"minecraft:impossible"
+		}
+	}
+}

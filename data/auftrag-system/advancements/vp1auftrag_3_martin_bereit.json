@@ -1,0 +1,20 @@
+{
+	"display":
+	{
+		"icon":
+		{
+			"item":"minecraft:iron_block"
+		},
+		"title":"Rede mit Martin!",
+		"frame":"goal",
+		"description":"Mach dich bereit und besprich die letzten Vorbereitungen."
+	},
+	"parent":"auftrag-system:vp1auftrag_3_martin",
+	"criteria":
+	{
+		"Kriterium":
+		{
+			"trigger":"minecraft:impossible"
+		}
+	}
+}

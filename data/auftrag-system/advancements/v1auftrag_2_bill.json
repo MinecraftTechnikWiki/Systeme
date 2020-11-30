@@ -1,0 +1,20 @@
+{
+	"display":
+	{
+		"icon":
+		{
+			"item":"minecraft:leather_boots"
+		},
+		"title":"Das verlorene Kind!",
+		"frame":"task",
+		"description":"Suche Bill."
+	},
+	"parent":"auftrag-system:v1auftrag_2",
+	"criteria":
+	{
+		"Kriterium":
+		{
+			"trigger":"minecraft:impossible"
+		}
+	}
+}

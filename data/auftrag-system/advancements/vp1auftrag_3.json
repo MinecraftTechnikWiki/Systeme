@@ -1,0 +1,20 @@
+{
+	"display":
+	{
+		"icon":
+		{
+			"item":"minecraft:white_wool"
+		},
+		"title":"3. Auftrag!",
+		"frame":"task",
+		"description":"Triff Bernd den Schäfer."
+	},
+	"parent":"auftrag-system:vp1auftrag",
+	"criteria":
+	{
+		"Kriterium":
+		{
+			"trigger":"minecraft:impossible"
+		}
+	}
+}

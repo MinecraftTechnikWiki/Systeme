@@ -1,0 +1,23 @@
+{
+	"display":
+	{
+		"icon":
+		{
+			"item":"minecraft:farmland"
+		},
+		"title":"Bestelle eine Acker!",
+		"frame":"task",
+		"description":"Pflüge den Garten um."
+	},
+	"parent":"auftrag-system:vp1auftrag_2_ralf",
+	"criteria":
+	{
+		"Kriterium":
+		{
+      "trigger": "minecraft:enter_block",
+      "conditions": {
+        "block": "minecraft:farmland"
+      }
+		}
+	}
+}

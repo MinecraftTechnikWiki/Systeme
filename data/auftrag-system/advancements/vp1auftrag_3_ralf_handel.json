@@ -1,0 +1,20 @@
+{
+	"display":
+	{
+		"icon":
+		{
+			"item":"minecraft:leather_chestplate"
+		},
+		"title":"Stoffrüstung!",
+		"frame":"goal",
+		"description":"Handle mit Ralf um Stoffkleidung zu erhalten."
+	},
+	"parent":"auftrag-system:vp1auftrag_3_ralf_schere",
+	"criteria":
+	{
+		"Kriterium":
+		{
+			"trigger":"minecraft:impossible"
+		}
+	}
+}

@@ -1,0 +1,20 @@
+{
+	"display":
+	{
+		"icon":
+		{
+			"item":"minecraft:bread"
+		},
+		"title":"Weizen-Brot!",
+		"frame":"goal",
+		"description":"Handle mit Ralf um Brot zu erhalten."
+	},
+	"parent":"auftrag-system:vp1auftrag_2_ralf_nahrung",
+	"criteria":
+	{
+		"Kriterium":
+		{
+			"trigger":"minecraft:impossible"
+		}
+	}
+}

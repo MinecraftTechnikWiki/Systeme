@@ -1,0 +1,20 @@
+{
+	"display":
+	{
+		"icon":
+		{
+			"item":"minecraft:beetroot"
+		},
+		"title":"Handel mit Klaus!",
+		"frame":"challenge",
+		"description":"Handle mit Klaus um ihm Nahrung zu geben."
+	},
+	"parent":"auftrag-system:vp1auftrag_2_nahrung",
+	"criteria":
+	{
+		"Kriterium":
+		{
+			"trigger":"minecraft:impossible"
+		}
+	}
+}

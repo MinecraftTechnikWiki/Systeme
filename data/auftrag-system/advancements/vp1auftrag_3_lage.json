@@ -1,0 +1,20 @@
+{
+	"display":
+	{
+		"icon":
+		{
+			"item":"minecraft:carved_pumpkin"
+		},
+		"title":"Lagebesprechung",
+		"frame":"task",
+		"description":"Lauf zu Bernd und entscheide weiter."
+	},
+	"parent":"auftrag-system:vp1auftrag_3_schafe",
+	"criteria":
+	{
+		"Kriterium":
+		{
+			"trigger":"minecraft:impossible"
+		}
+	}
+}

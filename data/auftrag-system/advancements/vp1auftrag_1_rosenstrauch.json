@@ -1,0 +1,49 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:rose_bush"
+    },
+    "title": "Pflücken!",
+    "description": "Finde und sammle alle 12 Rosensträucher!",
+    "frame": "goal"
+  },
+  "parent":"auftrag-system:vp1auftrag_1",
+  "criteria": {
+    "Kriterium1": {
+      "trigger": "minecraft:impossible"
+    },
+    "Kriterium2": {
+      "trigger": "minecraft:impossible"
+    },
+    "Kriterium3": {
+      "trigger": "minecraft:impossible"
+    },
+    "Kriterium4": {
+      "trigger": "minecraft:impossible"
+    },
+    "Kriterium5": {
+      "trigger": "minecraft:impossible"
+    },
+    "Kriterium6": {
+      "trigger": "minecraft:impossible"
+    },
+    "Kriterium7": {
+      "trigger": "minecraft:impossible"
+    },
+    "Kriterium8": {
+      "trigger": "minecraft:impossible"
+    },
+    "Kriterium9": {
+      "trigger": "minecraft:impossible"
+    },
+    "Kriterium10": {
+      "trigger": "minecraft:impossible"
+    },
+    "Kriterium11": {
+      "trigger": "minecraft:impossible"
+    },
+    "Kriterium12": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

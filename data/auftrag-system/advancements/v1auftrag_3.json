@@ -1,0 +1,20 @@
+{
+	"display":
+	{
+		"icon":
+		{
+			"item":"minecraft:oak_fence"
+		},
+		"title":"3. Auftrag!",
+		"frame":"task",
+		"description":"Klicke mit Rechts auf Bill um mehr über den Auftrag zu erfahren."
+	},
+	"parent":"auftrag-system:v1auftrag",
+	"criteria":
+	{
+		"Kriterium":
+		{
+			"trigger":"minecraft:impossible"
+		}
+	}
+}

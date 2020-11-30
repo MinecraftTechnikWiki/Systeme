@@ -1,0 +1,25 @@
+{
+  "display":
+	{
+		"icon":
+		{
+			"item":"minecraft:shears"
+		},
+		"title":"Geschoren wird jeder!",
+		"frame":"task",
+		"description":"Zeig den Schafen was eine ordentliche Rasur ist."
+	},
+  "parent":"auftrag-system:vp1auftrag_3_ralf",
+  "criteria": {
+    "requirement": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "minecraft:white_wool"
+          }
+        ]
+      }
+    }
+  }
+}

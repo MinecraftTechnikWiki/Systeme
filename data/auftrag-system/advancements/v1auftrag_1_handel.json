@@ -1,0 +1,20 @@
+{
+	"display":
+	{
+		"icon":
+		{
+			"item":"minecraft:mushroom_stew"
+		},
+		"title":"Handel!",
+		"frame":"goal",
+		"description":"Tausche die Pilzsuppe gegen deine Belohnung."
+	},
+	"parent":"auftrag-system:v1auftrag_1_pilzsuppe",
+	"criteria":
+	{
+		"Kriterium":
+		{
+			"trigger":"minecraft:impossible"
+		}
+	}
+}

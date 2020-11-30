@@ -1,0 +1,20 @@
+{
+	"display":
+	{
+		"icon":
+		{
+			"item":"minecraft:crossbow"
+		},
+		"title":"Angriff!",
+		"frame":"goal",
+		"description":"Die Plünderer kommen!"
+	},
+	"parent":"auftrag-system:vp1auftrag_3_golem",
+	"criteria":
+	{
+		"Kriterium":
+		{
+			"trigger":"minecraft:impossible"
+		}
+	}
+}

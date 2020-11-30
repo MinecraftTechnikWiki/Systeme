@@ -1,0 +1,20 @@
+{
+	"display":
+	{
+		"icon":
+		{
+			"item":"minecraft:oak_fence"
+		},
+		"title":"Zäune herstellen!",
+		"frame":"task",
+		"description":"Stelle für Bill 24 Zäune und ein Zauntor her."
+	},
+	"parent":"auftrag-system:v1auftrag_3",
+	"criteria":
+	{
+		"Kriterium":
+		{
+			"trigger":"minecraft:impossible"
+		}
+	}
+}

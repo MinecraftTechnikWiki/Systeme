@@ -1,0 +1,31 @@
+{
+	"display":
+	{
+		"icon":
+		{
+			"item":"minecraft:emerald_block"
+		},
+		"title":
+		{
+			"text":"Mehr Aufträge!",
+			"color":"green",
+			"bold":true
+		},
+		"frame":"task",
+		"background":"minecraft:textures/block/sandstone.png",
+		"description":
+		[
+			{
+				"text":"Die Auftragsbücher werden voller!",
+				"color":"gold"
+			}
+		]
+	},
+	"criteria":
+	{
+		"Kriterium":
+		{
+			"trigger":"minecraft:impossible"
+		}
+	}
+}

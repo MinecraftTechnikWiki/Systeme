@@ -1,0 +1,20 @@
+{
+	"display":
+	{
+		"icon":
+		{
+			"item":"minecraft:iron_chestplate"
+		},
+		"title":"Sprich mit Klaus!",
+		"frame":"goal",
+		"description":"Übergib ihm die Stoffkleidung."
+	},
+	"parent":"auftrag-system:vp1auftrag_3_klaus",
+	"criteria":
+	{
+		"Kriterium":
+		{
+			"trigger":"minecraft:impossible"
+		}
+	}
+}

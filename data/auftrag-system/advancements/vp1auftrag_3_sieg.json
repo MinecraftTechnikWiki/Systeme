@@ -1,0 +1,20 @@
+{
+	"display":
+	{
+		"icon":
+		{
+			"item":"minecraft:firework_rocket"
+		},
+		"title":"Sieg!",
+		"frame":"challenge",
+		"description":"Wir haben gesiegt!"
+	},
+	"parent":"auftrag-system:vp1auftrag_3_angriff",
+	"criteria":
+	{
+		"Kriterium":
+		{
+			"trigger":"minecraft:impossible"
+		}
+	}
+}

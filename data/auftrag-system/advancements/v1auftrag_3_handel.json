@@ -1,0 +1,20 @@
+{
+	"display":
+	{
+		"icon":
+		{
+			"item":"minecraft:oak_fence_gate"
+		},
+		"title":"Umzäunte Verhältnisse!",
+		"frame":"challenge",
+		"description":"Gib Bill die Zäune und das Zauntor."
+	},
+	"parent":"auftrag-system:v1auftrag_3_zaun",
+	"criteria":
+	{
+		"Kriterium":
+		{
+			"trigger":"minecraft:impossible"
+		}
+	}
+}

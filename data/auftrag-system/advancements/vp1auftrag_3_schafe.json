@@ -1,0 +1,20 @@
+{
+	"display":
+	{
+		"icon":
+		{
+			"item":"minecraft:lead"
+		},
+		"title":"An die Leinen!",
+		"frame":"task",
+		"description":"Nimm die Schafe mit der Leine mit zu Ralf."
+	},
+	"parent":"auftrag-system:vp1auftrag_3",
+	"criteria":
+	{
+		"Kriterium":
+		{
+			"trigger":"minecraft:impossible"
+		}
+	}
+}

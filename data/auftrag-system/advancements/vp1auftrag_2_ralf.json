@@ -1,0 +1,20 @@
+{
+	"display":
+	{
+		"icon":
+		{
+			"item":"minecraft:chest"
+		},
+		"title":"Hungriger Schmied!",
+		"frame":"task",
+		"description":"Berichte Ralf über den Hunger von Klaus."
+	},
+	"parent":"auftrag-system:vp1auftrag_2",
+	"criteria":
+	{
+		"Kriterium":
+		{
+			"trigger":"minecraft:impossible"
+		}
+	}
+}

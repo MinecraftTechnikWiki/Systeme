@@ -1,0 +1,20 @@
+{
+	"display":
+	{
+		"icon":
+		{
+			"item":"minecraft:bowl"
+		},
+		"title":"1. Auftrag!",
+		"frame":"task",
+		"description":"Klicke mit Rechts auf Jonas um mehr über den Auftrag zu erfahren."
+	},
+	"parent":"auftrag-system:v1auftrag",
+	"criteria":
+	{
+		"Kriterium":
+		{
+			"trigger":"minecraft:impossible"
+		}
+	}
+}

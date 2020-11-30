@@ -1,0 +1,20 @@
+{
+	"display":
+	{
+		"icon":
+		{
+			"item":"minecraft:iron_ore"
+		},
+		"title":"Gehe zum Bergmann!",
+		"frame":"task",
+		"description":"Sprich mit Martin in der Mine."
+	},
+	"parent":"auftrag-system:vp1auftrag_3_schafe",
+	"criteria":
+	{
+		"Kriterium":
+		{
+			"trigger":"minecraft:impossible"
+		}
+	}
+}
