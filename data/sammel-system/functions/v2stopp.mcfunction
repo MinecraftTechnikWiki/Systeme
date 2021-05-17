@@ -11,16 +11,16 @@ tag @a[tag=EtiSamS.2BeimEi] remove EtiSamS.2BeimEi
 tag @a[tag=EtiSamS.2NeuesEi] remove EtiSamS.2NeuesEi
 
 # Alle Spawn-Eier werden aus dem Inventar gelöscht.
-clear @a minecraft:creeper_spawn_egg{sammel-system:"v2gegenstand"}
-clear @a minecraft:zombie_spawn_egg{sammel-system:"v2gegenstand"}
-clear @a minecraft:skeleton_spawn_egg{sammel-system:"v2gegenstand"}
-clear @a minecraft:witch_spawn_egg{sammel-system:"v2gegenstand"}
-clear @a minecraft:sheep_spawn_egg{sammel-system:"v2gegenstand"}
-clear @a minecraft:mooshroom_spawn_egg{sammel-system:"v2gegenstand"}
-clear @a minecraft:rabbit_spawn_egg{sammel-system:"v2gegenstand"}
-clear @a minecraft:silverfish_spawn_egg{sammel-system:"v2gegenstand"}
-clear @a minecraft:guardian_spawn_egg{sammel-system:"v2gegenstand"}
-clear @a minecraft:creeper_spawn_egg{sammel-system:"v2gegenstand"}
+clear @a minecraft:creeper_spawn_egg{EigSamS.2Alle:true}
+clear @a minecraft:zombie_spawn_egg{EigSamS.2Alle:true}
+clear @a minecraft:skeleton_spawn_egg{EigSamS.2Alle:true}
+clear @a minecraft:witch_spawn_egg{EigSamS.2Alle:true}
+clear @a minecraft:sheep_spawn_egg{EigSamS.2Alle:true}
+clear @a minecraft:mooshroom_spawn_egg{EigSamS.2Alle:true}
+clear @a minecraft:rabbit_spawn_egg{EigSamS.2Alle:true}
+clear @a minecraft:silverfish_spawn_egg{EigSamS.2Alle:true}
+clear @a minecraft:guardian_spawn_egg{EigSamS.2Alle:true}
+clear @a minecraft:creeper_spawn_egg{EigSamS.2Alle:true}
 
 # Alle Sammel-Aier auf dem Boden werden entfernt.
 kill @e[tag=EtiSamS.2Alle]

@@ -1,3 +1,6 @@
+# Wenn das Sammel-Ei auf dem Boden liegt, wird es schwerelos, damit bei nachträglicher Boden-Änderung das Ei nicht mehr bewegt wird.
+execute as @e[type=minecraft:item,tag=EtiSamS.1Alle,nbt={OnGround:true}] run data merge entity @s {NoGravity:true,Motion:[0.0f,0.0f,0.0f]}
+
 # An der Position der Sammel-Eier wird geschaut, ob ein Spieler in einem Umkreis von zwei Metern vorhanden ist, wenn er sich dort aufhält, wird sein Wert gefundenen Eier in einen Vergleichswert kopiert.
 execute at @e[type=minecraft:item,tag=EtiSamS.1Alle] as @a[distance=..2,tag=!EtiSamS.1MaxEierGefunden] run scoreboard players operation @s PZSamS.1Vergl = @s PZSamS.1Eier
 
@@ -25,5 +28,5 @@ execute at @e[type=minecraft:item,tag=EtiSamS.1Ei9] run tag @p[distance=..2,tag=
 execute as @a[distance=..150,tag=!EtiSamS.1MaxEierGefunden] if score @s PZSamS.1Eier > @s PZSamS.1Vergl if score @s PZSamS.1Eier < #VarSamS.1Anzahl PZSamS.1Eier run tellraw @s ["Sammel-System.1:\n",{"text":"Du hast dein ","bold":true},{"score":{"name":"@s","objective":"PZSamS.1Eier"},"color":"dark_purple","bold":true},{"text":"."},{"text":" Sammel-Ei gefunden","bold":true} ]
 
 # Wenn der Spieler alle Eier gefunden hat, ist sein Wert gleich dem der Anzahl der Eier (zur Sicherheit wird größer gleich verwendet) und dann bekommen alle Spieler die auch die Sammel-Eier sammeln die Nachricht, dass der Spieler alle Eier gefunden hat. Damit die Nachricht nur einmal ausgegeben wird, erhält er danach ein Etikett.
-execute as @a[tag=!EtiSamS.1MaxEierGefunden] if score @s PZSamS.1Eier >= #VarSamS.1Anzahl PZSamS.1Eier at @s run tellraw @a[scores={PZSamS.1Eier=0..}] ["Sammel-System.1:\n",{"text":"Der Spieler ","bold":true,"color":"green"},{"selector":"@s"},{"text":" hat alle ","bold":true,"color":"green"},{"score":{"name":"#VarSamS.1Anzahl","objective":"PZSamS.1Eier"},"color":"dark_purple","bold":true},{"text":" Sammel-Eier gefunden!","bold":true,"color":"green"} ]
+execute as @a[tag=!EtiSamS.1MaxEierGefunden] if score @s PZSamS.1Eier >= #VarSamS.1Anzahl PZSamS.1Eier at @s run tellraw @a[scores={PZSamS.1Eier=0..}] ["Sammel-System.1:\n",{"text":"Der Spieler ","bold":true,"color":"green"},{"selector":"@s","color":"gold","bold":true},{"text":" hat alle ","bold":true,"color":"green"},{"score":{"name":"#VarSamS.1Anzahl","objective":"PZSamS.1Eier"},"color":"dark_purple","bold":true},{"text":" Sammel-Eier gefunden!","bold":true,"color":"green"} ]
 execute as @a[tag=!EtiSamS.1MaxEierGefunden] if score @s PZSamS.1Eier >= #VarSamS.1Anzahl PZSamS.1Eier run tag @s add EtiSamS.1MaxEierGefunden

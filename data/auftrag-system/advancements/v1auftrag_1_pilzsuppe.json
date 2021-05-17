@@ -7,7 +7,7 @@
 		},
 		"title":"Pilzige Angelegenheit!",
 		"frame":"task",
-		"description":"Finde und birnge die Pilzsuppe zu Jonas."
+		"description":"Finde und bringe die Pilzsuppe zu Jonas."
 	},
 	"parent":"auftrag-system:v1auftrag_1",
 	"criteria":

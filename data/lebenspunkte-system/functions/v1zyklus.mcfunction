@@ -3,7 +3,7 @@ execute as @e[tag=EtiLebP.1Herzen] run scoreboard players operation @s PZLebP.1V
 execute as @e[tag=EtiLebP.1Herzen] store result score @s PZLebP.1Leben run data get entity @s Health
 
 # Eine neu gespawnte Kreatur besitzt einen Vergleichswert von null, daher wird bei dieser das aktuelle Leben dem maximalen Leben gleichgesetzt
-execute as @e[tag=EtiLebP.1Herzen,scores={PZLebP.1Vergl=0}] run scoreboard players operation @s PZLebP.1MaxLeb = @s PZLebP.1Leben
+execute as @e[tag=EtiLebP.1Herzen,scores={PZLebP.1Vergl=0}] store result score @s PZLebP.1MaxLeb run attribute @s minecraft:generic.max_health get
 
 # Alle Tiere die mit den Spawn-Eiern erschaffen wurden (entsprechendes Etikett) werden geprüft ob sie noch ihre aktuellen Herzen haben, wenn nicht wird deren Vergleichspunktestand auf eins gesetzt und darauf hin die Funktion für das Tier aufgerufen
 execute as @e[tag=EtiLebP.1Herzen] unless score @s PZLebP.1Vergl = @s PZLebP.1Leben run scoreboard players set @s PZLebP.1Vergl 1

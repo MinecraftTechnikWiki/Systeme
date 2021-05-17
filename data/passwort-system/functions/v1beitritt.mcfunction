@@ -1,0 +1,23 @@
+# Wenn der Spieler wieder beigetreten ist, werden ihm die Etiketten entfernt und der Wert auf null gesetzt.
+tag @s[tag=EtiPasswS.1Auswahl] remove EtiPasswS.1Auswahl
+tag @s[tag=EtiPasswS.1Angemeldet] remove EtiPasswS.1Angemeldet
+scoreboard players set @s PZPasswS.1Bei 0
+
+# Der Spieler bekommt, sofern er noch kein Buch besitzt, dass Passwort-Buch ausgehändigt. Ebenfalls bekommt er eine Benachrichtigung wie er es benutzen kann.
+give @s[nbt=!{Inventory:[{tag:{EigPasswS.1Buch:true} } ] }] minecraft:writable_book{EigPasswS.1Alle:true,EigPasswS.1Buch:true,Enchantments:[{id:-1}],display:{Name:'{"text":"Passwort-Buch","color":"dark_purple","bold":true}',Lore:['"Wähle das Buch aus"','"um im Chat die"','"Passwort-Eingabe"','"zu tätigen."'] } }
+tellraw @s ["Passwort-System.1:\n",{"text":"Wähle das Buch in der Schnellleiste aus um das Passwort einzutippen.","color":"gray","bold":true}]
+
+# Das Etikett für den beitritt wird vergeben.
+tag @s add EtiPasswS.1Beitritt
+
+# Falls der Spieler noch keine Nummer besitzt, wird ein Rüstungsständer erzeugt.
+execute if entity @s[tag=!EtiPasswS.1Nummer] run summon minecraft:armor_stand ~ ~ ~ {Small:true,Invisible:true,Marker:true,Tags:["EtiPasswS.1Alle","EtiPasswS.1Passwort","EtiPasswS.1Nummer"]}
+
+# Der Spieler und sein dazugehöriger Rüstungsständer bekommen die gleiche Nummer zugewiesen.
+execute store result score @s[tag=!EtiPasswS.1Nummer] PZPasswS.1Nr store result score @e[type=minecraft:armor_stand,tag=EtiPasswS.1Nummer,sort=nearest,limit=1] PZPasswS.1Nr run scoreboard players add VarPasswS.1Nummer PZPasswS.1Nr 1
+
+# Dem Rüstungsständer wird das Etikett entfernt, da er die Nummer nun besitzt.
+execute if entity @s[tag=!EtiPasswS.1Nummer] run tag @e[type=minecraft:armor_stand,tag=EtiPasswS.1Nummer,sort=nearest,limit=1] remove EtiPasswS.1Nummer
+
+# Dem Spieler wird das Etikett gegeben.
+tag @s[tag=!EtiPasswS.1Nummer] add EtiPasswS.1Nummer

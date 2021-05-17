@@ -1,4 +1,4 @@
-# Punktestand-Ziele werden erstellt
+# Punkte-Ziele werden erstellt
 scoreboard objectives add PZHungS.2Zeit minecraft.custom:minecraft.play_one_minute ["Hungerpunkte-System.2: ",{"text":"Spielzeit","bold":true}]
 
 scoreboard objectives add PZHungS.2Trinken dummy ["Hungerpunkte-System.2: ",{"text":"Trinken","bold":true}]
@@ -21,12 +21,12 @@ effect give @a[distance=..15] minecraft:hunger 6 255 true
 scoreboard players set @a[distance=..15] PZHungS.2Trinken 80
 
 # Den Spielern werden verschiedene Nahrungsmittel gegeben die den Wasserhaushalt des Spielers erhöhen
-give @a[distance=..15] minecraft:potion{hungerpunkte-system:"v2gegenstand",display:{Lore:['"Drink mich"']},Potion:"minecraft:water"} 1
-give @a[distance=..15] minecraft:milk_bucket{hungerpunkte-system:"v2gegenstand",display:{Lore:['"Drink mich"']} } 1
-give @a[distance=..15] minecraft:rabbit_stew{hungerpunkte-system:"v2gegenstand",display:{Lore:['"Drink mich"']} } 1
-give @a[distance=..15] minecraft:mushroom_stew{hungerpunkte-system:"v2gegenstand",display:{Lore:['"Drink mich"']} } 1
-give @a[distance=..15] minecraft:beetroot_soup{hungerpunkte-system:"v2gegenstand",display:{Lore:['"Drink mich"']} } 1
-give @a[distance=..15] minecraft:melon_slice{hungerpunkte-system:"v2gegenstand",display:{Lore:['"Drink mich"']} } 64
+give @a[distance=..15] minecraft:potion{EigHungS.2Alle:true,display:{Lore:['"Drink mich"']},Potion:"minecraft:water"} 1
+give @a[distance=..15] minecraft:milk_bucket{EigHungS.2Alle:true,display:{Lore:['"Drink mich"']} } 1
+give @a[distance=..15] minecraft:rabbit_stew{EigHungS.2Alle:true,display:{Lore:['"Drink mich"']} } 1
+give @a[distance=..15] minecraft:mushroom_stew{EigHungS.2Alle:true,display:{Lore:['"Drink mich"']} } 1
+give @a[distance=..15] minecraft:beetroot_soup{EigHungS.2Alle:true,display:{Lore:['"Drink mich"']} } 1
+give @a[distance=..15] minecraft:melon_slice{EigHungS.2Alle:true,display:{Lore:['"Drink mich"']} } 64
 
 # Eine Nachricht mit Anleitung für den Spieler
 tellraw @a[distance=..15] ["Hungerpunkte-System.2: ",{"text":"Trinke nach Gelegenheit immer etwas, da sich dein Wasserhaushalt nach Zeiten immer verringert. Den Wasserhaushalt kann man sich mit der Shift-Taste oben in der Mitte anzeigen lassen.","bold":true}]

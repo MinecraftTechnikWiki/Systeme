@@ -17,11 +17,11 @@ team remove TMLebP.2Leb10
 team remove TMLebP.2Leb0
 
 # Die Spawn-Eier in den Inventaren der Spieler werden entfernt
-clear @a minecraft:dolphin_spawn_egg{lebenspunkte-system:"v2gegenstand"}
-clear @a minecraft:panda_spawn_egg{lebenspunkte-system:"v2gegenstand"}
-clear @a minecraft:llama_spawn_egg{lebenspunkte-system:"v2gegenstand"}
-clear @a minecraft:fox_spawn_egg{lebenspunkte-system:"v2gegenstand"}
+clear @a minecraft:dolphin_spawn_egg{EigLebP.2Alle:true}
+clear @a minecraft:panda_spawn_egg{EigLebP.2Alle:true}
+clear @a minecraft:llama_spawn_egg{EigLebP.2Alle:true}
+clear @a minecraft:fox_spawn_egg{EigLebP.2Alle:true}
 
 # Alle Kreaturen und eventuell auf den Boden geworfene Spawn-Eier werden gelöscht
-tag @e[type=minecraft:item,nbt={Item:{tag:{lebenspunkte-system:"v2gegenstand"} } }] add EtiLebP.2Alle
+tag @e[type=minecraft:item,nbt={Item:{tag:{EigLebP.2Alle:true} } }] add EtiLebP.2Alle
 kill @e[tag=EtiLebP.2Alle]

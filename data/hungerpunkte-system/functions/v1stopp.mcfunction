@@ -13,10 +13,10 @@ gamemode creative @a[distance=..15,gamemode=!creative]
 effect clear @a[distance=..15,nbt={ActiveEffects:[{}]}]
 
 # Alle Nahrungsmittel die der Spieler noch nicht gegessen hatte, werden wieder entfernt
-clear @a minecraft:apple{hungerpunkte-system:"v1gegenstand"}
-clear @a minecraft:cooked_porkchop{hungerpunkte-system:"v1gegenstand"}
-clear @a minecraft:bread{hungerpunkte-system:"v1gegenstand"}
-clear @a minecraft:cooked_cod{hungerpunkte-system:"v1gegenstand"}
+clear @a minecraft:apple{EigHungS.1Alle:true}
+clear @a minecraft:cooked_porkchop{EigHungS.1Alle:true}
+clear @a minecraft:bread{EigHungS.1Alle:true}
+clear @a minecraft:cooked_cod{EigHungS.1Alle:true}
 
 # Falls Nahrungsmittel auf dem Boden geworfen wurden, werden sie ebenfalls gelöscht
-kill @e[type=minecraft:item,nbt={Item:{tag:{hungerpunkte-system:"v1gegenstand"} } }]
+kill @e[type=minecraft:item,nbt={Item:{tag:{EigHungS.1Alle:true} } }]

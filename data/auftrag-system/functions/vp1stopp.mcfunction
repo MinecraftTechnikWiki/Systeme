@@ -49,5 +49,5 @@ execute positioned ~-32 ~ ~-83 run kill @e[type=minecraft:item,dx=64,dy=64,dz=64
 execute positioned ~-32 ~ ~-83 run kill @e[type=minecraft:leash_knot,dx=64,dy=64,dz=64]
 execute positioned ~-32 ~ ~-83 run kill @e[type=minecraft:iron_golem,dx=64,dy=64,dz=64]
 
-# Der dauerhaft geladene chunk wird wieder deaktiviert.
+# Der dauerhaft geladene Chunk wird wieder deaktiviert.
 forceload remove ~ ~

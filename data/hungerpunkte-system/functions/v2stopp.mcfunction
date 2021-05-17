@@ -20,16 +20,16 @@ effect clear @a[distance=..15,nbt={ActiveEffects:[{}]}]
 tag @a[tag=EtiHungS.2HaelfteWasser] remove EtiHungS.2HaelfteWasser
 
 # Alle Nahrungsmittel werden wieder entfernt
-clear @a minecraft:potion{hungerpunkte-system:"v2gegenstand"}
-clear @a minecraft:milk_bucket{hungerpunkte-system:"v2gegenstand"}
-clear @a minecraft:rabbit_stew{hungerpunkte-system:"v2gegenstand"}
-clear @a minecraft:mushroom_stew{hungerpunkte-system:"v2gegenstand"}
-clear @a minecraft:beetroot_soup{hungerpunkte-system:"v2gegenstand"}
-clear @a minecraft:melon_slice{hungerpunkte-system:"v2gegenstand"}
+clear @a minecraft:potion{EigHungS.2Alle:true}
+clear @a minecraft:milk_bucket{EigHungS.2Alle:true}
+clear @a minecraft:rabbit_stew{EigHungS.2Alle:true}
+clear @a minecraft:mushroom_stew{EigHungS.2Alle:true}
+clear @a minecraft:beetroot_soup{EigHungS.2Alle:true}
+clear @a minecraft:melon_slice{EigHungS.2Alle:true}
 
 clear @a[distance=..15] minecraft:bowl
 clear @a[distance=..15] minecraft:bucket
 clear @a[distance=..15] minecraft:glass_bottle
 
 # Falls die Nahrungsmittel auf den Boden geworfen sind, werden sie ebenfalls entfernt
-kill @e[distance=..50,type=minecraft:item,nbt={Item:{tag:{hungerpunkte-system:"v2gegenstand"} } }]
+kill @e[distance=..50,type=minecraft:item,nbt={Item:{tag:{EigHungS.2Alle:true} } }]

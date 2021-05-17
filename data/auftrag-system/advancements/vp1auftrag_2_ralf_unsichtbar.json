@@ -25,10 +25,5 @@
         }
       }
     },
-    "requirements": [
-        [
-        "requirement1",
-        "requirement2"
-      ]
-    ]
+    "requirements": [ ["requirement1", "requirement2"] ]
 }

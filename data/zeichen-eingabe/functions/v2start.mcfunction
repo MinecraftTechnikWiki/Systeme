@@ -17,7 +17,7 @@ execute at @e[type=minecraft:donkey,tag=EtiZeiEin.2Sitz] run summon minecraft:ar
 # An der Position der Zeichen-Partikelwolke wird ein Schild platziert, dass die Zeichen der Partikelwolken verbinden kann.
 execute at @e[tag=EtiZeiEin.2Zeichen] run setblock ~ ~ ~ minecraft:oak_sign[rotation=4]{Text1:'[{"text":""}]'} replace
 
-# Alle Zeichen die eintippbar sind, werden als unsichtbare Rüstungsständer ohne Schwerkraft mit ihren Namen angezeigt, an der Stell des Esels erzeugt.
+# Alle Zeichen die eintippbar sind, werden als unsichtbare Rüstungsständer ohne Schwerkraft mit ihren Namen angezeigt, und werden an der Stelle des Esels erzeugt.
 execute at @e[type=minecraft:donkey,tag=EtiZeiEin.2Sitz] run summon minecraft:armor_stand ~2 ~1 ~-1.25 {Small:true,NoGravity:true,Invisible:true,CustomNameVisible:true,CustomName:'{"text":"Q","bold":true}',Tags:["EtiZeiEin.2Alle"] }
 execute at @e[type=minecraft:donkey,tag=EtiZeiEin.2Sitz] run summon minecraft:armor_stand ~2 ~1 ~-1 {Small:true,NoGravity:true,Invisible:true,CustomNameVisible:true,CustomName:'{"text":"W","bold":true}',Tags:["EtiZeiEin.2Alle"] }
 execute at @e[type=minecraft:donkey,tag=EtiZeiEin.2Sitz] run summon minecraft:armor_stand ~2 ~1 ~-0.75 {Small:true,NoGravity:true,Invisible:true,CustomNameVisible:true,CustomName:'{"text":"E","bold":true}',Tags:["EtiZeiEin.2Alle"] }

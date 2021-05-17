@@ -1,5 +1,5 @@
 # Das geworfene Spawn-Ei vor dem Spieler wird in den Objektdaten so geändert, dass es den Namen anzeigt und nicht verschwindet.
-data merge entity @e[distance=..2,type=minecraft:item,nbt={Item:{tag:{sammel-system:"v2gegenstand"} } },sort=nearest,limit=1] {CustomNameVisible:true,CustomName:'{"text":"Sammel-Ei","bold":true}',Tags:["EtiSamS.2Alle","EtiSamS.2SammelEi"],Age:-32768s,PickupDelay:32767s}
+data merge entity @e[distance=..2,type=minecraft:item,nbt={Item:{tag:{EigSamS.2Alle:true} } },sort=nearest,limit=1] {CustomNameVisible:true,CustomName:'{"text":"Sammel-Ei","bold":true}',Tags:["EtiSamS.2Alle","EtiSamS.2SammelEi"],Age:-32768s,PickupDelay:32767s}
 
 # Damit der Spieler nicht das Ei direkt als eingesammelt markiert bekommt, erhält er das Etikett.
 tag @s[tag=!EtiSamS.2BeimEi] add EtiSamS.2BeimEi

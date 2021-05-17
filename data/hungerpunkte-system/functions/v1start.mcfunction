@@ -13,10 +13,10 @@ gamemode survival @a[distance=..15,gamemode=!survival]
 effect give @a[distance=..15] minecraft:hunger 6 255 true
 
 # Dem Spieler werden verschiedene Nahrungsmittel gegeben, die er essen kann
-give @a[distance=..15] minecraft:apple{hungerpunkte-system:"v1gegenstand",display:{Lore:['"Iss mich"']} } 64
-give @a[distance=..15] minecraft:cooked_porkchop{hungerpunkte-system:"v1gegenstand",display:{Lore:['"Iss mich"']} } 64
-give @a[distance=..15] minecraft:bread{hungerpunkte-system:"v1gegenstand",display:{Lore:['"Iss mich"']} } 64
-give @a[distance=..15] minecraft:cooked_cod{hungerpunkte-system:"v1gegenstand",display:{Lore:['"Iss mich"']} } 64
+give @a[distance=..15] minecraft:apple{EigHungS.1Alle:true,display:{Lore:['"Iss mich"']} } 64
+give @a[distance=..15] minecraft:cooked_porkchop{EigHungS.1Alle:true,display:{Lore:['"Iss mich"']} } 64
+give @a[distance=..15] minecraft:bread{EigHungS.1Alle:true,display:{Lore:['"Iss mich"']} } 64
+give @a[distance=..15] minecraft:cooked_cod{EigHungS.1Alle:true,display:{Lore:['"Iss mich"']} } 64
 
 # Eine Nachricht mit Anleitung für den Spieler
 tellraw @a[distance=..15] ["Hungerpunkte-System.1: ",{"text":"Iss verschiedene Nahrungsmittel, damit dein Nahrungshaushalt abwechselungsreich bleibt, isst du dagegen immer nur das gleiche, so schadest du dir nach einiger Zeit selbst.","bold":true}]
