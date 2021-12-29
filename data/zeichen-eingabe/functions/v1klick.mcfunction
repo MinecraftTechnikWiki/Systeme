@@ -1,5 +1,5 @@
-# Wenn der Spieler den Wert eins besitzt, hat er auf Eingabe löschen detippt, wodurch die Partikelwolken einen leeren Namen bekommen
-execute if entity @p[scores={PZZeiEin.1Taste=1}] as @e[type=minecraft:area_effect_cloud,tag=EtiZeiEin.1Alle,sort=nearest,limit=2] run data merge entity @s {CustomName:'{"text":""}'}
+# Wenn der Spieler den Wert eins besitzt, hat er auf Eingabe löschen getippt, wodurch die Partikelwolken einen leeren Namen bekommen.
+execute if entity @p[scores={PZZeiEin.1Taste=1}] as @e[type=minecraft:marker,tag=EtiZeiEin.1Schild,sort=nearest,limit=1] run data merge entity @s {data:{EigZeiEin.1Zeichen:"",EigZeiEin.1Zeichenkette:""} }
 
 # Je nach Zeichen das der Spieler angeklickt hat, erhält er einen bestimmten Wert. Dieser bestimmt, welches Zeichen die Zeichen-Partikelwolke bekommt.
 execute if entity @p[scores={PZZeiEin.1Taste=44}] run data merge entity @s {CustomName:'{"bold":true,"color":"dark_purple","text":","}'}
@@ -37,7 +37,7 @@ execute if entity @p[scores={PZZeiEin.1Taste=214}] run data merge entity @s {Cus
 execute if entity @p[scores={PZZeiEin.1Taste=220}] run data merge entity @s {CustomName:'{"bold":true,"color":"dark_purple","text":"Ü"}'}
 
 # Die beiden Namen der Partikelwolken werden im Schild zusammengefügt.
-execute at @s run data merge block ~ ~ ~ {Text1:'[{"entity":"@e[tag=EtiZeiEin.1Zeichenkette,sort=nearest,limit=1]","nbt":"CustomName","interpret":true},{"entity":"@e[tag=EtiZeiEin.1Zeichen,sort=nearest,limit=1]","nbt":"CustomName","interpret":true}]'}
+execute at @s run data merge block ~ ~ ~ {Text1:'[{"entity":"@e[tag=EtiZeiEin.1Schild,sort=nearest,limit=1]","nbt":"data.\\"EigZeiEin.1Zeichenkette\\"","interpret":true},{"entity":"@e[tag=EtiZeiEin.1Schild,sort=nearest,limit=1]","nbt":"data.\\"EigZeiEin.1Zeichen\\"","interpret":true}]'}
 
 # Die Zeichenketten-Partikelwolke erhält anschließend die komplette Zeichenkette des Schildes als Namen.
-execute at @s run data modify entity @e[type=minecraft:area_effect_cloud,tag=EtiZeiEin.1Zeichenkette,sort=nearest,limit=1] CustomName set from block ~ ~ ~ Text1
+execute at @s run data modify entity @e[type=minecraft:marker,tag=EtiZeiEin.1Schild,sort=nearest,limit=1] data."EigZeiEin.1Zeichenkette" set from block ~ ~ ~ Text1

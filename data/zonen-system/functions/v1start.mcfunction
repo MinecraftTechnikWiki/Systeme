@@ -24,7 +24,7 @@ give @a[distance=..15] minecraft:armor_stand{EigZonS.1Alle:true,display:{Name:'{
 give @a[distance=..15] minecraft:armor_stand{EigZonS.1Alle:true,display:{Name:'{"text":"Kubus-Zone","color":"gold","bold":true}',Lore:['"Platziere den Rüstungsständer"','"um die Zone zu erzeugen"']},EntityTag:{Small:true,Marker:true,Invisible:true,NoGravity:true,CustomNameVisible:true,CustomName:'{"text":"-Zone","color":"gold","bold":true}',Tags:["EtiZonS.1Alle","EtiZonS.1Zone","EtiZonS.1Kubus"] } } 16
 
 # Es wird eine Partikelwolke erzeugt, an deren Position ein Schild aufgestellt wird. Das wird benötigt um den Zonen-Namen zusammen zu fügen und der Zone schlussendlich übergeben zu können.
-summon minecraft:area_effect_cloud ~ ~1 ~ {Duration:-1,Age:-2147483648,WaitTime:-2147483648,Particle:"minecraft:block minecraft:air",Tags:["EtiZonS.1Alle","EtiZonS.1Schild"],CustomName:'{"text":"Unbekannt","color":"red","bold":true}'}
+summon minecraft:marker ~ ~1 ~ {Tags:["EtiZonS.1Alle","EtiZonS.1Schild"]}
 execute at @e[tag=EtiZonS.1Schild] run setblock ~ ~ ~ minecraft:oak_sign replace
 
 # Der Chunk wird aktiviert.

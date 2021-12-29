@@ -12,6 +12,6 @@ execute as @e[distance=..2,type=minecraft:item,tag=!EtiWerkS.1Drop] run data mer
 # Damit die neue Hacke an die Inventar-Position kommen kann, werden 35 Boote gegeben (nicht stapelbar), die das Invetar füllen. Anschließend wird die Hacke im Inventarplatz gelöscht und die Drop-Hacke kann dann sofort aufgesammelt werden. Danach werden die Boote gelöscht.
 give @s minecraft:oak_boat{EigWerkS.1InventarBelegen:true} 35
 kill @e[distance=..2,type=minecraft:item,nbt={Item:{tag:{EigWerkS.1InventarBelegen:true} } }]
-replaceitem entity @s weapon.mainhand minecraft:air
+item replace entity @s weapon.mainhand with minecraft:air
 data merge entity @e[type=minecraft:item,tag=EtiWerkS.1Drop,sort=nearest,limit=1] {PickupDelay:0s}
 clear @s minecraft:oak_boat{EigWerkS.1InventarBelegen:true}

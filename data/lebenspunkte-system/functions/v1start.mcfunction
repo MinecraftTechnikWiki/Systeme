@@ -12,6 +12,5 @@ give @a[distance=..25] minecraft:rabbit_spawn_egg{EigLebP.1Alle:true,display:{Lo
 give @a[distance=..25] minecraft:horse_spawn_egg{EigLebP.1Alle:true,display:{Lore:['"Eine Kreatur mit"','"Lebenspunkten"'] },EntityTag:{CustomNameVisible:true,Tags:["EtiLebP.1Alle","EtiLebP.1Herzen"],DeathLootTable:"minecraft:empty"} }
 
 # Partikelwolken mit Herz-Zeichen im Namen werden gespawnt und ein Schild wird platziert dass die Zeichen kombinieren kann
-summon minecraft:area_effect_cloud ~ ~1 ~ {Duration:-1,Age:-2147483648,WaitTime:-2147483648,Particle:"minecraft:block minecraft:air",Tags:["EtiLebP.1Alle","EtiLebP.1Herz"],CustomName:'{"text":"❤","color":"gray"}'}
-summon minecraft:area_effect_cloud ~ ~1 ~ {Duration:-1,Age:-2147483648,WaitTime:-2147483648,Particle:"minecraft:block minecraft:air",Tags:["EtiLebP.1Alle","EtiLebP.1HerzRot"],CustomName:'{"text":"❤","color":"red"}'}
-execute at @e[tag=EtiLebP.1Herz] run setblock ~ ~ ~ minecraft:oak_sign{Text1:'[{"text":""}]'} replace
+summon minecraft:marker ~ ~1 ~ {Tags:["EtiLebP.1Alle","EtiLebP.1Schild"]}
+execute at @e[tag=EtiLebP.1Schild] run setblock ~ ~ ~ minecraft:oak_sign replace

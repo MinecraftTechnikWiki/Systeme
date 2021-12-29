@@ -1,6 +1,6 @@
 # Wenn man dem Spiel beigetreten ist, wird einem das Etikett entfernt. Allgemein wird die Beitritt-Funktion aufgerufen, wenn man noch nicht das Etikett besitzt.
 tag @a[tag=EtiPasswS.1Beitritt,scores={PZPasswS.1Bei=1..}] remove EtiPasswS.1Beitritt
-execute if entity @e[type=minecraft:armor_stand,tag=EtiPasswS.1Schild,limit=1] as @a[tag=!EtiPasswS.1Beitritt] run function passwort-system:v1beitritt
+execute if data storage passwort-system:v1daten "EigPasswS.1Passwort" as @a[tag=!EtiPasswS.1Beitritt] run function passwort-system:v1beitritt
 
 # Solange man nicht angemeldet ist, wird man stehts zum festen Punkt teleportiert, falls man versucht zu entkommen.
 execute positioned ~ ~-0.5 ~3 run tellraw @a[distance=1..,tag=!EtiPasswS.1Angemeldet] ["Passwort-System.1:\n",{"text":"Du kommst erst frei nach dem du das richtige Passwort eingetragen hast!","color":"red","bold":true}]

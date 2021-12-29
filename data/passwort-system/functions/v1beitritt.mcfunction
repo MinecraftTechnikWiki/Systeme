@@ -1,5 +1,6 @@
 # Wenn der Spieler wieder beigetreten ist, werden ihm die Etiketten entfernt und der Wert auf null gesetzt.
 tag @s[tag=EtiPasswS.1Auswahl] remove EtiPasswS.1Auswahl
+tag @s[tag=EtiPasswS.1Passwort,tag=!EtiPasswS.1Angemeldet] remove EtiPasswS.1Passwort
 tag @s[tag=EtiPasswS.1Angemeldet] remove EtiPasswS.1Angemeldet
 scoreboard players set @s PZPasswS.1Bei 0
 
@@ -11,13 +12,13 @@ tellraw @s ["Passwort-System.1:\n",{"text":"Wähle das Buch in der Schnellleiste
 tag @s add EtiPasswS.1Beitritt
 
 # Falls der Spieler noch keine Nummer besitzt, wird ein Rüstungsständer erzeugt.
-execute if entity @s[tag=!EtiPasswS.1Nummer] run summon minecraft:armor_stand ~ ~ ~ {Small:true,Invisible:true,Marker:true,Tags:["EtiPasswS.1Alle","EtiPasswS.1Passwort","EtiPasswS.1Nummer"]}
+execute if entity @s[tag=!EtiPasswS.1Nummer] run summon minecraft:marker ~ ~ ~ {Tags:["EtiPasswS.1Alle","EtiPasswS.1Passwort","EtiPasswS.1NummerFehlt"]}
 
 # Der Spieler und sein dazugehöriger Rüstungsständer bekommen die gleiche Nummer zugewiesen.
-execute store result score @s[tag=!EtiPasswS.1Nummer] PZPasswS.1Nr store result score @e[type=minecraft:armor_stand,tag=EtiPasswS.1Nummer,sort=nearest,limit=1] PZPasswS.1Nr run scoreboard players add VarPasswS.1Nummer PZPasswS.1Nr 1
+execute store result score @s[tag=!EtiPasswS.1Nummer] PZPasswS.1Nr store result score @e[type=minecraft:marker,tag=EtiPasswS.1NummerFehlt,sort=nearest,limit=1] PZPasswS.1Nr run scoreboard players add VarPasswS.1Nummer PZPasswS.1Nr 1
 
 # Dem Rüstungsständer wird das Etikett entfernt, da er die Nummer nun besitzt.
-execute if entity @s[tag=!EtiPasswS.1Nummer] run tag @e[type=minecraft:armor_stand,tag=EtiPasswS.1Nummer,sort=nearest,limit=1] remove EtiPasswS.1Nummer
+execute if entity @s[tag=!EtiPasswS.1Nummer] run tag @e[type=minecraft:marker,tag=EtiPasswS.1NummerFehlt,sort=nearest,limit=1] remove EtiPasswS.1NummerFehlt
 
 # Dem Spieler wird das Etikett gegeben.
 tag @s[tag=!EtiPasswS.1Nummer] add EtiPasswS.1Nummer

@@ -34,5 +34,5 @@ teleport @a[team=TMKontPS.3ROT,scores={PZKontPS.3Wurf=1..}] @e[type=minecraft:ar
 teleport @a[team=TMKontPS.3BLAU,scores={PZKontPS.3Wurf=1..}] @e[type=minecraft:armor_stand,tag=EtiKontPS.3TeamBLAU,tag=!EtiKontPS.3Etappe,sort=nearest,limit=1]
 
 # Spieler die das Totem geworfen haben, erhalten das Totem in ihr Inventar zurück und der Wert wird wieder auf null gesetzt.
-replaceitem entity @a[scores={PZKontPS.3Wurf=1..}] weapon.mainhand minecraft:totem_of_undying{kontrollpunkt-system:"v3gegenstand",display:{Name:'{"text":"Zurückkehren","color":"yellow","bold":true}',Lore:['"Wirf den Gegenstand mit Q"','"um zum letzten"','"Kontrollpunkt zurück zu kehren"']} }
+item replace entity @a[scores={PZKontPS.3Wurf=1..}] weapon.mainhand with minecraft:totem_of_undying{kontrollpunkt-system:"v3gegenstand",display:{Name:'{"text":"Zurückkehren","color":"yellow","bold":true}',Lore:['"Wirf den Gegenstand mit Q"','"um zum letzten"','"Kontrollpunkt zurück zu kehren"']} }
 scoreboard players set @a[scores={PZKontPS.3Wurf=1..}] PZKontPS.3Wurf 0

@@ -1,5 +1,5 @@
 # Punkte-Ziele werden erstellt
-scoreboard objectives add PZHungS.2Zeit minecraft.custom:minecraft.play_one_minute ["Hungerpunkte-System.2: ",{"text":"Spielzeit","bold":true}]
+scoreboard objectives add PZHungS.2Zeit minecraft.custom:minecraft.play_time ["Hungerpunkte-System.2: ",{"text":"Spielzeit","bold":true}]
 
 scoreboard objectives add PZHungS.2Trinken dummy ["Hungerpunkte-System.2: ",{"text":"Trinken","bold":true}]
 scoreboard objectives setdisplay list PZHungS.2Trinken

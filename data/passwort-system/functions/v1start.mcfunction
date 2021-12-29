@@ -6,5 +6,5 @@ scoreboard objectives add PZPasswS.1Bei minecraft.custom:minecraft.leave_game ["
 data merge storage passwort-system:v1daten {EigPasswS.1Passwort:""}
 
 # Ein Rüstungsständer, an dem ein Schild gesetzt wird, wird erzeugt.
-summon minecraft:armor_stand ~ ~1 ~ {Small:true,Invisible:true,Tags:["EtiPasswS.1Alle","EtiPasswS.1Schild"]}
-execute at @e[type=minecraft:armor_stand,tag=EtiPasswS.1Schild] run setblock ~ ~ ~ minecraft:oak_sign replace
+#summon minecraft:armor_stand ~ ~1 ~ {Small:true,Invisible:true,Tags:["EtiPasswS.1Alle","EtiPasswS.1Schild"]}
+#execute at @e[type=minecraft:armor_stand,tag=EtiPasswS.1Schild] run setblock ~ ~ ~ minecraft:oak_sign replace

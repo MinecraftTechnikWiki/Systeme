@@ -8,10 +8,10 @@ tag @a[scores={PZWerkS.1Bete=1..}] add EtiWerkS.1Ernte
 execute as @a[tag=EtiWerkS.1Ernte] run function werkzeug-system:v1hacke_stufe
 
 # Den Punktestand für das Ernten der Ackerpflanze wieder zurücksetzen.
-scoreboard players reset @a[tag=EtiWerkS.1Ernte] PZWerkS.1Weizen
-scoreboard players reset @a[tag=EtiWerkS.1Ernte] PZWerkS.1Karotte
-scoreboard players reset @a[tag=EtiWerkS.1Ernte] PZWerkS.1Kartoff
-scoreboard players reset @a[tag=EtiWerkS.1Ernte] PZWerkS.1Bete
+scoreboard players set @a[tag=EtiWerkS.1Ernte] PZWerkS.1Weizen 0
+scoreboard players set @a[tag=EtiWerkS.1Ernte] PZWerkS.1Karotte 0
+scoreboard players set @a[tag=EtiWerkS.1Ernte] PZWerkS.1Kartoff 0
+scoreboard players set @a[tag=EtiWerkS.1Ernte] PZWerkS.1Bete 0
 
 # Das Etikett für die Ernte wieder entfernen.
 tag @a[tag=EtiWerkS.1Ernte] remove EtiWerkS.1Ernte

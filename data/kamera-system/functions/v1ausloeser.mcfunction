@@ -35,7 +35,7 @@ tag @s[tag=EtiKamS.1BeimMonitor] remove EtiKamS.1BeimMonitor
 tag @s[tag=EtiKamS.1KameraVorhanden] remove EtiKamS.1KameraVorhanden
 
 # Der Spieler erhält im Chat eine anklickbare Nachricht auf die er klicken kann um den Auslöser zu betätigen.
-tellraw @s ["Kamera-System.1:\n",{"text":"Drücke T und tippe 'nächste Kamera'","bold":true},"\n",{"text":"Nächste Kamera","color":"gray","underlined":true,"bold":true,"hoverEvent":{"action":"show_text","value":{"text":"Tippe für nächste Kamera"} },"clickEvent":{"action":"run_command","value":"/trigger PZKamS.1Ausl set 1"} }]
+tellraw @s ["Kamera-System.1:\n",{"text":"Drücke T und tippe 'nächste Kamera'","bold":true},"\n",{"text":"Nächste Kamera","color":"gray","bold":true,"underlined":true,"hoverEvent":{"action":"show_text","contents":{"text":"Tippe für nächste Kamera"} },"clickEvent":{"action":"run_command","value":"/trigger PZKamS.1Ausl set 1"} }]
 
 # Damit der Spieler den Auslöser immer wieder betätigen kann, wird ihm die Berechtigung gegeben und sein Wert wird auf null gesetzt.
 scoreboard players enable @s PZKamS.1Ausl
