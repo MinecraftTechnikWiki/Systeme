@@ -1,3 +1,6 @@
+
+#give @a[distance=..15] minecraft:writable_book{EigWahlS.1Alle:true,EigWahlS.1Buch:true,display:{Name:'{"text":"Wahlmöglichkeiten","color":"dark_purple","bold":true}',Lore:['"Tippe in das Buch"','"einen Eintrag der zur"','"Wahl hinzugefügt werden soll."'] } }
+
 # Es werden zwei Punkte-Ziele erstellt, welche für den Auslöser und das Wahl-Ergebnis genutzt werden.
 scoreboard objectives add PZWahlS.1Ausl trigger ["Wahl-System.1: ",{"text":"Auslöser für Nachrichten","bold":true}]
 scoreboard objectives add PZWahlS.1Wahl dummy ["Wahl-System.1: ",{"text":"Wahl abgestimmt","bold":true}]

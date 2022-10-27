@@ -11,13 +11,13 @@ tellraw @s ["Passwort-System.1:\n",{"text":"Wähle das Buch in der Schnellleiste
 # Das Etikett für den beitritt wird vergeben.
 tag @s add EtiPasswS.1Beitritt
 
-# Falls der Spieler noch keine Nummer besitzt, wird ein Rüstungsständer erzeugt.
+# Falls der Spieler noch keine Nummer besitzt, wird ein Markierer erzeugt.
 execute if entity @s[tag=!EtiPasswS.1Nummer] run summon minecraft:marker ~ ~ ~ {Tags:["EtiPasswS.1Alle","EtiPasswS.1Passwort","EtiPasswS.1NummerFehlt"]}
 
-# Der Spieler und sein dazugehöriger Rüstungsständer bekommen die gleiche Nummer zugewiesen.
+# Der Spieler und sein dazugehöriger Markierer bekommen die gleiche Nummer zugewiesen.
 execute store result score @s[tag=!EtiPasswS.1Nummer] PZPasswS.1Nr store result score @e[type=minecraft:marker,tag=EtiPasswS.1NummerFehlt,sort=nearest,limit=1] PZPasswS.1Nr run scoreboard players add VarPasswS.1Nummer PZPasswS.1Nr 1
 
-# Dem Rüstungsständer wird das Etikett entfernt, da er die Nummer nun besitzt.
+# Dem Markierer wird das Etikett entfernt, da er die Nummer nun besitzt.
 execute if entity @s[tag=!EtiPasswS.1Nummer] run tag @e[type=minecraft:marker,tag=EtiPasswS.1NummerFehlt,sort=nearest,limit=1] remove EtiPasswS.1NummerFehlt
 
 # Dem Spieler wird das Etikett gegeben.
