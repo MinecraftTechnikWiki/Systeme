@@ -1,5 +1,5 @@
 # Wenn das Sammel-Ei auf dem Boden liegt, wird es schwerelos, damit bei nachträglicher Boden-Änderung das Ei nicht mehr bewegt wird.
-execute as @e[type=minecraft:item,tag=EtiSamS.1Alle,nbt={OnGround:true}] run data merge entity @s {NoGravity:true,Motion:[0.0f,0.0f,0.0f]}
+execute as @e[type=minecraft:item,tag=EtiSamS.1Alle,nbt={OnGround:true}] run data merge entity @s {NoGravity:true,Motion:[0.0d,0.0d,0.0d]}
 
 # An der Position der Sammel-Eier wird geschaut, ob ein Spieler in einem Umkreis von zwei Metern vorhanden ist, wenn er sich dort aufhält, wird sein Wert gefundenen Eier in einen Vergleichswert kopiert.
 execute at @e[type=minecraft:item,tag=EtiSamS.1Alle] as @a[distance=..2,tag=!EtiSamS.1MaxEierGefunden] run scoreboard players operation @s PZSamS.1Vergl = @s PZSamS.1Eier

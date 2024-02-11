@@ -5,7 +5,7 @@
 		{
 			"item":"minecraft:farmland"
 		},
-		"title":"Bestelle eine Acker!",
+		"title":"Bestelle einen Acker!",
 		"frame":"task",
 		"description":"Pflüge den Garten um."
 	},

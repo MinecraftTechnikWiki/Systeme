@@ -1,10 +1,13 @@
-# Es wird der Prozentwert berechnet
-scoreboard players operation @s PZLebP.2Vergl = @s PZLebP.2Leben
-scoreboard players operation @s PZLebP.2Vergl *= #KonstLebP.2HUNDERTPROZENT PZLebP.2MaxLeb
-scoreboard players operation @s PZLebP.2Vergl /= @s PZLebP.2MaxLeb
+# Das maximale Leben wird in eine Variable gespeichert.
+execute store result score VarLebP.2Max PZLebP.2Leben run attribute @s minecraft:generic.max_health get
 
-# Je nach Prozent der Leben wird die Kreatur in eines der Teams gesteckt
-team join TMLebP.2Leb0 @s[scores={PZLebP.2Vergl=0..9}]
+# Es wird der Prozentwert berechnet.
+scoreboard players operation @s PZLebP.2Vergl = @s PZLebP.2Leben
+scoreboard players operation @s PZLebP.2Vergl *= #KonstLebP.2HUNDERT PZLebP.2Leben
+scoreboard players operation @s PZLebP.2Vergl /= VarLebP.2Max PZLebP.2Leben
+
+# Je nach Prozent der Leben wird die Kreatur in eine der Mannschaften gesteckt.
+#team join TMLebP.2Leb0 @s[scores={PZLebP.2Vergl=0..9}]
 team join TMLebP.2Leb10 @s[scores={PZLebP.2Vergl=10..19}]
 team join TMLebP.2Leb20 @s[scores={PZLebP.2Vergl=20..29}]
 team join TMLebP.2Leb30 @s[scores={PZLebP.2Vergl=30..39}]

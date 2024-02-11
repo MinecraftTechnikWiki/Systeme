@@ -1,5 +1,5 @@
 # Wenn das Sammel-Ei auf dem Boden liegt, wird es schwerelos, damit bei nachträglicher Boden-Änderung das Ei nicht mehr bewegt wird.
-execute as @e[type=minecraft:item,tag=EtiSamS.2Alle,nbt={OnGround:true}] run data merge entity @s {NoGravity:true,Motion:[0.0f,0.0f,0.0f]}
+execute as @e[type=minecraft:item,tag=EtiSamS.2Alle,nbt={OnGround:true}] run data merge entity @s {NoGravity:true,Motion:[0.0d,0.0d,0.0d]}
 
 # Falls der Spieler die Spawn-Eier nicht gedroppt hat, sondern mit einem Rechtsklick die Kreatur erzeugt, wird ihm die Nachricht ausgegeben und die Kreatur wird entfernt.
 execute at @e[tag=EtiSamS.2KeinSammelEi] run tellraw @a[distance=..5] ["Sammel-System.2: ",{"text":"Droppe die Sammel-Eier mit der Taste Q!","bold":true}]

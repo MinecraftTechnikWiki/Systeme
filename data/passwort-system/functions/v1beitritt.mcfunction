@@ -5,10 +5,10 @@ tag @s[tag=EtiPasswS.1Angemeldet] remove EtiPasswS.1Angemeldet
 scoreboard players set @s PZPasswS.1Bei 0
 
 # Der Spieler bekommt, sofern er noch kein Buch besitzt, dass Passwort-Buch ausgehändigt. Ebenfalls bekommt er eine Benachrichtigung wie er es benutzen kann.
-give @s[nbt=!{Inventory:[{tag:{EigPasswS.1Buch:true} } ] }] minecraft:writable_book{EigPasswS.1Alle:true,EigPasswS.1Buch:true,Enchantments:[{id:-1}],display:{Name:'{"text":"Passwort-Buch","color":"dark_purple","bold":true}',Lore:['"Wähle das Buch aus"','"um im Chat die"','"Passwort-Eingabe"','"zu tätigen."'] } }
-tellraw @s ["Passwort-System.1:\n",{"text":"Wähle das Buch in der Schnellleiste aus um das Passwort einzutippen.","color":"gray","bold":true}]
+give @s[nbt=!{Inventory:[{tag:{EigPasswS.1Buch:true} } ] }] minecraft:writable_book{EigPasswS.1Alle:true,EigPasswS.1Buch:true,Enchantments:[{id:-1}],display:{Name:'{"text":"Passwort-Buch","color":"dark_purple","bold":true}',Lore:['"Wähle das Buch aus"','"und öffne es"','"um in diesem die"','"Passwort-Eingabe"','"zu tätigen."'] } }
+tellraw @s ["Passwort-System.1:\n",{"text":"Wähle das Buch in der Schnellleiste aus und tätige einen Rechtsklick um das Passwort dort einzutippen.","color":"gray","bold":true}]
 
-# Das Etikett für den beitritt wird vergeben.
+# Das Etikett für den Beitritt wird vergeben.
 tag @s add EtiPasswS.1Beitritt
 
 # Falls der Spieler noch keine Nummer besitzt, wird ein Markierer erzeugt.

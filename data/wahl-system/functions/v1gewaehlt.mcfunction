@@ -12,7 +12,7 @@ execute if score VarWahlS.1Tick PZWahlS.1Wahl matches 20.. run scoreboard player
 execute if score VarWahlS.1Sekunde PZWahlS.1Wahl matches 1.. run title @a[scores={PZWahlS.1Wahl=1..5}] actionbar ["",{"text":"Wahl endet == ","bold":true},{"score":{"name":"VarWahlS.1Sekunde","objective":"PZWahlS.1Wahl"},"color":"dark_purple","bold":true}]
 
 # Erreicht die Sekunden-Variable den Wert null, wird im Chat der Gewinner der Abstimmung bei allen Spielern die an der Wahl teilgenommen haben angezeigt.
-execute if score VarWahlS.1Sekunde PZWahlS.1Wahl matches ..0 as @e[type=minecraft:armor_stand,tag=EtiWahlS.1Wahl] if score @s PZWahlS.1Ausl = VarWahlS.1Gewinner PZWahlS.1Wahl run tellraw @a[scores={PZWahlS.1Wahl=1..5}] ["Wahl-System.1:\n",{"text":"Gewonnen hat ","bold":true},{"entity":"@s","nbt":"CustomName","interpret":true},{"text":" mit ","bold":true},{"score":{"name":"@s","objective":"PZWahlS.1Wahl"},"color":"dark_purple","bold":true},{"text":" Punkt(en)","bold":true}]
+execute if score VarWahlS.1Sekunde PZWahlS.1Wahl matches ..0 as @e[type=minecraft:marker,tag=EtiWahlS.1Wahl] if score @s PZWahlS.1Ausl = VarWahlS.1Gewinner PZWahlS.1Wahl run tellraw @a[scores={PZWahlS.1Wahl=1..5}] ["Wahl-System.1:\n",{"text":"Gewonnen hat ","bold":true},{"entity":"@s","nbt":"CustomName","interpret":true},{"text":" mit ","bold":true},{"score":{"name":"@s","objective":"PZWahlS.1Wahl"},"color":"dark_purple","bold":true},{"text":" Stimme(n)!","bold":true}]
 
 # Wenn die Sekunden-Variable den Wert null erreicht hat, werden die Wahlentscheidungen der Spieler zurückgesetzt und die Sekunden-Variable wird wieder auf 15 gesetzt.
 execute if score VarWahlS.1Sekunde PZWahlS.1Wahl matches ..0 run scoreboard players set @a[scores={PZWahlS.1Wahl=1..5}] PZWahlS.1Wahl 0

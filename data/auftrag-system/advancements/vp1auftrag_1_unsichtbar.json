@@ -1,18 +1,22 @@
 {
-  "rewards": {
-    "function": "auftrag-system:vp1auftrag_1_rosenstrauch"
-  },
   "parent":"auftrag-system:vp1auftrag_1",
   "criteria": {
     "requirement": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
+        "player": [],
         "items": [
           {
-            "item": "minecraft:rose_bush"
+            "items": [
+              "minecraft:rose_bush"
+            ]
           }
         ]
       }
     }
+  },
+  "rewards": {
+    "function": "auftrag-system:vp1auftrag_1_rosenstrauch"
   }
 }
+

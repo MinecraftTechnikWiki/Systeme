@@ -11,9 +11,6 @@ data modify entity @s[tag=EtiKamS.1Kamera] ArmorItems[3] set value {id:"minecraf
 teleport @s[tag=EtiKamS.1Kamera] ~ ~0.5 ~
 execute store result score @s[tag=EtiKamS.1Kamera] PZKamS.1Nr run scoreboard players add VarKamS.1Nummer PZKamS.1Nr 1
 
-# Das Etikett wird entfernt, wenn die Kamera einen Halter hat.
-tag @s[tag=EtiKamS.1Kamera] remove EtiKamS.1Erstellen
-
 # Falls keine Kamer-Halterung vorhanden war, wird ein Drop erzeugt der die Kamera beinhaltet.
 execute if entity @s[tag=!EtiKamS.1Kamera] run summon minecraft:item ~ ~ ~ {Item:{id:"minecraft:armor_stand",Count:1b,tag:{EigKamS.1Alle:true,Enchantments:[{id:-1}],display:{Name:'{"text":"Kamera","color":"aqua","bold":true}',Lore:['"Platziere den Rüstungsständer"','"unter einem Kamera-Ständer"','"um die Kamera zu erzeugen."']},EntityTag:{Invisible:true,NoGravity:true,Tags:["EtiKamS.1Alle","EtiKamS.1Erstellen"] } } } }
 
@@ -22,6 +19,9 @@ execute if entity @s[tag=!EtiKamS.1Kamera,tag=!EtiKamS.1MonitorFehlt] run tellra
 
 # Es wird eine Fehlermeldung ausgegeben, wenn es keinen Monitor gibt.
 execute if entity @s[tag=EtiKamS.1MonitorFehlt] run tellraw @a[distance=..5] ["Kamera-System.1:\n",{"text":"Die Kamera konnte nicht an einem Kamera-Ständer aufgehängt werden, da es keinen Kamera-Tisch gibt.","color":"red","bold":true}]
+
+# Das Etikett wird entfernt, wenn die Kamera einen Halter hat.
+tag @s[tag=EtiKamS.1Kamera] remove EtiKamS.1Erstellen
 
 # Falls die Kamera nicht erstellt werden konnte, wird der Rüstungsständer gelöscht.
 kill @s[tag=!EtiKamS.1Kamera]

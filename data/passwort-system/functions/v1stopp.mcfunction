@@ -2,8 +2,15 @@
 scoreboard objectives remove PZPasswS.1Bei
 scoreboard objectives remove PZPasswS.1Nr
 
-# Der NBT-Speicher wird geleert.
+# Der Datenspeicher wird geleert.
 data remove storage passwort-system:v1daten "EigPasswS.1Passwort"
+data remove storage passwort-system:v1daten "EigPasswS.1Kennzeichen"
+data remove storage passwort-system:v1daten "EigPasswS.1Zeichen"
+data remove storage passwort-system:v1daten "EigPasswS.1Zeichenliste"
+data remove storage passwort-system:v1daten "EigPasswS.1Ziffern"
+data remove storage passwort-system:v1daten "EigPasswS.1Kleinbuchstaben"
+data remove storage passwort-system:v1daten "EigPasswS.1Grossbuchstaben"
+data remove storage passwort-system:v1daten "EigPasswS.1Sonderzeichen"
 
 # Das Buch zum Schreiben des Passwortes wird entfernt.
 clear @a minecraft:writable_book{EigPasswS.1Alle:true}

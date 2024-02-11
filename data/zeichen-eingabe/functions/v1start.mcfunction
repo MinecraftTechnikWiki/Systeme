@@ -1,11 +1,8 @@
-# Das Punktestand-Ziel für den Auslöser wird erstellt.
-scoreboard objectives add PZZeiEin.1Taste trigger ["Zeichen-Eingabe.1: ",{"text":"Tastenklick","bold":true}]
+# Das Punkte-Ziel für den Auslöser wird erstellt.
+scoreboard objectives add PZZeiEin.1Ausl trigger ["Zeichen-Eingabe.1: ",{"text":"Tastenklick","bold":true}]
 
-# Zwei Partikelwolken werden erstellt, welche die eingetippten Zeichen speichern
+give @a[distance=..15] minecraft:stick{EigZeiEin.1Alle:true,EigZeiEin.1Stock:true,Enchantments:[{id:-1}],display:{Name:'{"text":"Zeichen-Eingabe","color":"dark_purple","bold":true}',Lore:['"Wähle den Stock aus"','"um die Zeichen-"','"Eingabe im Chat"','"anzeigen zu lassen."'] } }
 
-summon minecraft:marker ~ ~1 ~ {Tags:["EtiZeiEin.1Alle","EtiZeiEin.1Schild"],data:{EigZeiEin.1Zeichen:"",EigZeiEin.1Zeichenkette:""} }
-#summon minecraft:area_effect_cloud ~ ~1 ~ {Duration:-1,Age:-2147483648,WaitTime:-2147483648,Particle:"minecraft:block minecraft:air",Tags:["EtiZeiEin.1Alle","EtiZeiEin.1Zeichen"],CustomName:'{"text":"","color":"gray"}'}
-#summon minecraft:area_effect_cloud ~ ~2 ~ {Duration:-1,Age:-2147483648,WaitTime:-2147483648,Particle:"minecraft:block minecraft:air",Tags:["EtiZeiEin.1Alle","EtiZeiEin.1Zeichenkette"],CustomName:'{"text":"","color":"gray"}'}
+summon minecraft:marker ~ ~1 ~ {Tags:["EtiZeiEin.1Alle","EtiZeiEin.1Zeichenkette"],data:{EigZeiEin.1Zeichenkette:[] } }
 
-# An der Position der Partikelwolke wird ein Schild aufgestellt, welches für das Verbinden von Zeichen verwendet wird.
-execute at @e[tag=EtiZeiEin.1Schild] run setblock ~ ~ ~ minecraft:oak_sign replace
+forceload add ~ ~

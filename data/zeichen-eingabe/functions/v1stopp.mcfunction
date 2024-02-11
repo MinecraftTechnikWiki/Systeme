@@ -1,6 +1,12 @@
 # Das Punktestand-Ziel wird wieder gelöscht.
-scoreboard objectives remove PZZeiEin.1Taste
+scoreboard objectives remove PZZeiEin.1Ausl
 
-# Das Schild wie auch die Partikelwolken werden entfernt
-execute at @e[tag=EtiZeiEin.1Schild] run setblock ~ ~ ~ minecraft:air replace
+tag @a[tag=EtiZeiEin.1Auswahl] remove EtiZeiEin.1Auswahl
+
+clear @a minecraft:stick{EigZeiEin.1Alle:true}
+
+# Der Markierer wird entfernt.
+tag @e[type=minecraft:item,nbt={Item:{tag:{EigZeiEin.1Alle:true} } }] add EtiZeiEin.1Alle
 kill @e[tag=EtiZeiEin.1Alle]
+
+forceload remove ~ ~
