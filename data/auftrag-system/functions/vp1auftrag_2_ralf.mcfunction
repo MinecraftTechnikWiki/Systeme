@@ -5,7 +5,7 @@ scoreboard players set @p[distance=..3,advancements={auftrag-system:vp1auftrag_2
 scoreboard players set @p[distance=..3,advancements={auftrag-system:vp1auftrag_2_ralf_anbau=true,auftrag-system:vp1auftrag_2_ralf_nahrung=false},scores={PZAufS.p1Reden=1..,PZAufS.p1Nachr=3..}] PZAufS.p1Nachr 1
 
 # Wenn der Spieler die Brote ins Inventar gelegt hat, erhält er zwei Fortschritte und Klaus erwartet ihn wieder.
-tag @p[distance=..3,advancements={auftrag-system:vp1auftrag_2_ralf_nahrung=true,auftrag-system:vp1auftrag_2_ralf_handel=false},nbt={Inventory:[{tag:{EigAufS.p1Brot:true} } ] }] add EtiAufS.p1Erledigt
+tag @p[distance=..3,advancements={auftrag-system:vp1auftrag_2_ralf_nahrung=true,auftrag-system:vp1auftrag_2_ralf_handel=false},nbt={Inventory:[{components:{"minecraft:custom_data":{EigAufS.p1Brot:true} } } ] }] add EtiAufS.p1Erledigt
 advancement grant @p[distance=..3,tag=EtiAufS.p1Erledigt] only auftrag-system:vp1auftrag_2_ralf_handel
 advancement grant @p[distance=..3,tag=EtiAufS.p1Erledigt] only auftrag-system:vp1auftrag_2_nahrung
 tellraw @p[distance=..3,tag=EtiAufS.p1Erledigt] ["",{"text":"[1/1]","color":"gray"},{"text":" «","color":"gold","bold":true},{"entity":"@e[distance=..2,type=minecraft:armor_stand,tag=EtiAufS.p1Name,sort=nearest,limit=1]","nbt":"CustomName","interpret":true},{"text":"» ","color":"gold","bold":true},{"text":"Damit sollte Klaus dann keinen Hunger mehr leiden. Natürlich kannst du auch was davon haben, aber Klaus hat Vorrang, das verstehst du doch.","color":"gray"} ]
@@ -16,8 +16,9 @@ tag @p[distance=..3,tag=EtiAufS.p1Erledigt] remove EtiAufS.p1Erledigt
 
 # Wenn der Spieler alles abgeerntet hat, ermöglicht Ralf einen Handel im Handelsmenü.
 tag @p[distance=..3,advancements={auftrag-system:vp1auftrag_2_ralf_nahrung=true,auftrag-system:vp1auftrag_2_ralf_handel=false},scores={PZAufS.p1Reden=1..}] add EtiAufS.p1Inventar
-tellraw @p[distance=..3,tag=EtiAufS.p1Inventar] ["",{"text":"[1/1]","color":"gray"},{"text":" «","color":"gold","bold":true},{"entity":"@e[distance=..2,type=minecraft:armor_stand,tag=EtiAufS.p1Name,sort=nearest,limit=1]","nbt":"CustomName","interpret":true},{"text":"» ","color":"gold","bold":true},{"text":"Der Anbau trägt Früchte! Für den Weizen gebe ich dir mein schon fertiges Brot. Aber beachte, ich tausche nur einmal im Handeslmenü mit dir, denn meine Nahrungsreserven sind begrenzt.","color":"yellow"} ]
-execute if entity @p[distance=..3,tag=EtiAufS.p1Inventar] run data merge entity @s {NoAI:true,Offers:{Recipes:[{buy:{id:"minecraft:wheat",Count:3b},sell:{id:"minecraft:bread",Count:1b,tag:{EigAufS.p1Alle:true,EigAufS.p1Brot:true} },maxUses:3,uses:0} ] } }
+tellraw @p[distance=..3,tag=EtiAufS.p1Inventar] ["",{"text":"[1/1]","color":"gray"},{"text":" «","color":"gold","bold":true},{"entity":"@e[distance=..2,type=minecraft:armor_stand,tag=EtiAufS.p1Name,sort=nearest,limit=1]","nbt":"CustomName","interpret":true},{"text":"» ","color":"gold","bold":true},{"text":"Der Anbau trägt Früchte! Für den Weizen gebe ich dir mein schon fertiges Brot. Aber beachte, ich tausche nur einmal im Handelsmenü mit dir, denn meine Nahrungsreserven sind begrenzt.","color":"yellow"} ]
+execute if entity @p[distance=..3,tag=EtiAufS.p1Inventar] run data merge entity @s {NoAI:true,Offers:{Recipes:[{buy:{id:"minecraft:wheat",count:3},sell:{id:"minecraft:bread",count:1,components:{"minecraft:custom_data":{EigAufS.p1Alle:true,EigAufS.p1Brot:true} } },maxUses:3,uses:0} ] } }
+execute as @p[distance=..3,tag=EtiAufS.p1Inventar] run bossbar set auftrag-system:vp1sammeln players
 tag @p[distance=..3,tag=EtiAufS.p1Inventar] remove EtiAufS.p1Inventar
 
 # Wenn der Spieler den Anweisungen folgt, aber noch nicht die Ernte eingefahren hat, erklärt Ralf ihm was er machen muss.

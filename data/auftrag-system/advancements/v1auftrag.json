@@ -3,7 +3,7 @@
 	{
 		"icon":
 		{
-			"item":"minecraft:emerald"
+			"id":"minecraft:emerald"
 		},
 		"title":
 		{
@@ -23,7 +23,7 @@
 	},
 	"criteria":
 	{
-		"Kriterium":
+		"Befehl":
 		{
 			"trigger":"minecraft:impossible"
 		}

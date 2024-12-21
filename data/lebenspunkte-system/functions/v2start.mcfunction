@@ -3,7 +3,7 @@ scoreboard objectives add PZLebP.2Leben dummy ["Lebenspunkte-System.2: ",{"text"
 scoreboard objectives add PZLebP.2Vergl dummy ["Lebenspunkte-System.2: ",{"text":"Die Herzen der Kreaturen vor einem Tick","bold":true}]
 
 # Die Konstante 100 für die Prozentrechnung wird gesetzt.
-scoreboard players set #KonstLebP.2HUNDERT PZLebP.2Leben 100
+scoreboard players set KonstLebP.2HUNDERT PZLebP.2Leben 100
 
 # Neun Mannschaften für die Leben in Prozent werden angelegt.
 team add TMLebP.2Leb100 ["Lebenspunkte-System.2: ",{"text":"100% Leben","bold":true}]
@@ -28,11 +28,10 @@ team modify TMLebP.2Leb40 suffix ["",{"text":" [","color":"red"},{"text":"LP: ",
 team modify TMLebP.2Leb30 suffix ["",{"text":" [","color":"red"},{"text":"LP: ","color":"gold"},{"text":"⬛⬛⬛","color":"red"},{"text":"⬛⬛⬛⬛⬛⬛⬛","color":"dark_gray"},{"text":"]","color":"red"}]
 team modify TMLebP.2Leb20 suffix ["",{"text":" [","color":"red"},{"text":"LP: ","color":"gold"},{"text":"⬛⬛","color":"red"},{"text":"⬛⬛⬛⬛⬛⬛⬛⬛","color":"dark_gray"},{"text":"]","color":"red"}]
 team modify TMLebP.2Leb10 suffix ["",{"text":" [","color":"red"},{"text":"LP: ","color":"gold"},{"text":"⬛","color":"red"},{"text":"⬛⬛⬛⬛⬛⬛⬛⬛⬛","color":"dark_gray"},{"text":"]","color":"red"}]
-team modify TMLebP.2Leb0 suffix ["",{"text":" [","color":"red"},{"text":"LP: ","color":"gold"},{"text":" ","color":"red"},{"text":"⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛","color":"dark_gray"},{"text":"]","color":"red"}]
 
 # Spieler in einem Umkreis von bis zu 15 Metern erhalten Spawn-Eier, mit denen man Kreaturen mit Lebensleisten spawnen kann.
-give @a[distance=..15] minecraft:tropical_fish_spawn_egg{EigLebP.2Alle:true,display:{Lore:['"Eine Kreatur mit"','"Lebenspunkten"'] },EntityTag:{CustomNameVisible:true,CustomName:'{"text":""}',Tags:["EtiLebP.2Alle","EtiLebP.2Leben"],DeathLootTable:"minecraft:empty"} }
-give @a[distance=..15] minecraft:dolphin_spawn_egg{EigLebP.2Alle:true,display:{Lore:['"Eine Kreatur mit"','"Lebenspunkten"'] },EntityTag:{CustomNameVisible:true,CustomName:'{"text":""}',Tags:["EtiLebP.2Alle","EtiLebP.2Leben"],DeathLootTable:"minecraft:empty"} }
-give @a[distance=..15] minecraft:axolotl_spawn_egg{EigLebP.2Alle:true,display:{Lore:['"Eine Kreatur mit"','"Lebenspunkten"'] },EntityTag:{CustomNameVisible:true,CustomName:'{"text":""}',Tags:["EtiLebP.2Alle","EtiLebP.2Leben"],DeathLootTable:"minecraft:empty"} }
-give @a[distance=..15] minecraft:glow_squid_spawn_egg{EigLebP.2Alle:true,display:{Lore:['"Eine Kreatur mit"','"Lebenspunkten"'] },EntityTag:{CustomNameVisible:true,CustomName:'{"text":""}',Tags:["EtiLebP.2Alle","EtiLebP.2Leben"],DeathLootTable:"minecraft:empty"} }
-give @a[distance=..15] minecraft:frog_spawn_egg{EigLebP.2Alle:true,display:{Lore:['"Eine Kreatur mit"','"Lebenspunkten"'] },EntityTag:{CustomNameVisible:true,CustomName:'{"text":""}',Tags:["EtiLebP.2Alle","EtiLebP.2Leben"],DeathLootTable:"minecraft:empty"} }
+give @a[distance=..15] minecraft:tropical_fish_spawn_egg[minecraft:entity_data={CustomName:'{"text":""}',CustomNameVisible:true,DeathLootTable:"minecraft:empty",Tags:["EtiLebP.2Alle","EtiLebP.2Leben"],id:"minecraft:tropical_fish"},minecraft:lore=['"Eine Kreatur mit"','"Lebenspunkten"'],minecraft:custom_data={EigLebP.2Alle:true}]
+give @a[distance=..15] minecraft:dolphin_spawn_egg[minecraft:entity_data={CustomName:'{"text":""}',CustomNameVisible:true,DeathLootTable:"minecraft:empty",Tags:["EtiLebP.2Alle","EtiLebP.2Leben"],id:"minecraft:dolphin"},minecraft:lore=['"Eine Kreatur mit"','"Lebenspunkten"'],minecraft:custom_data={EigLebP.2Alle:true}]
+give @a[distance=..15] minecraft:axolotl_spawn_egg[minecraft:entity_data={CustomName:'{"text":""}',CustomNameVisible:true,DeathLootTable:"minecraft:empty",Tags:["EtiLebP.2Alle","EtiLebP.2Leben"],id:"minecraft:axolotl"},minecraft:lore=['"Eine Kreatur mit"','"Lebenspunkten"'],minecraft:custom_data={EigLebP.2Alle:true}]
+give @a[distance=..15] minecraft:glow_squid_spawn_egg[minecraft:entity_data={CustomName:'{"text":""}',CustomNameVisible:true,DeathLootTable:"minecraft:empty",Tags:["EtiLebP.2Alle","EtiLebP.2Leben"],id:"minecraft:glow_squid"},minecraft:lore=['"Eine Kreatur mit"','"Lebenspunkten"'],minecraft:custom_data={EigLebP.2Alle:true}]
+give @a[distance=..15] minecraft:frog_spawn_egg[minecraft:entity_data={CustomName:'{"text":""}',CustomNameVisible:true,DeathLootTable:"minecraft:empty",Tags:["EtiLebP.2Alle","EtiLebP.2Leben"],id:"minecraft:frog"},minecraft:lore=['"Eine Kreatur mit"','"Lebenspunkten"'],minecraft:custom_data={EigLebP.2Alle:true}]

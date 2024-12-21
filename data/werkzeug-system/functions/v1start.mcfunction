@@ -8,11 +8,11 @@ scoreboard objectives add PZWerkS.1Kartoff minecraft.mined:minecraft.potatoes ["
 scoreboard objectives add PZWerkS.1Bete minecraft.mined:minecraft.beetroots ["Werkzeug-System.1: ",{"text":"Rote Bete geerntet","bold":true}]
 
 # Die fünf verschiedenen Hacken mit verschiedenen Verzauberungsstufen werden dem Spieler gegeben.
-give @a[distance=..25] minecraft:wooden_hoe{werzeug-system:"v1gegenstand",Enchantments:[{id:"minecraft:unbreaking",lvl:1s}],display:{Lore:['"Klicke mit der linken Maustaste"','"mit Hacke um Feldfrüchte"','"in einem bestimmten"','"Umkreis zu ernten"'] } }
-give @a[distance=..25] minecraft:stone_hoe{werzeug-system:"v1gegenstand",Enchantments:[{id:"minecraft:unbreaking",lvl:2s}],display:{Lore:['"Klicke mit der linken Maustaste"','"mit Hacke um Feldfrüchte"','"in einem bestimmten"','"Umkreis zu ernten"'] } }
-give @a[distance=..25] minecraft:iron_hoe{werzeug-system:"v1gegenstand",Enchantments:[{id:"minecraft:unbreaking",lvl:3s}],display:{Lore:['"Klicke mit der linken Maustaste"','"mit Hacke um Feldfrüchte"','"in einem bestimmten"','"Umkreis zu ernten"'] } }
-give @a[distance=..25] minecraft:golden_hoe{werzeug-system:"v1gegenstand",Enchantments:[{id:"minecraft:unbreaking",lvl:4s}],display:{Lore:['"Klicke mit der linken Maustaste"','"mit Hacke um Feldfrüchte"','"in einem bestimmten"','"Umkreis zu ernten"'] } }
-give @a[distance=..25] minecraft:diamond_hoe{werzeug-system:"v1gegenstand",Enchantments:[{id:"minecraft:unbreaking",lvl:5s}],display:{Lore:['"Klicke mit der linken Maustaste"','"mit Hacke um Feldfrüchte"','"in einem bestimmten"','"Umkreis zu ernten"'] } }
+give @a[distance=..25] minecraft:wooden_hoe[minecraft:lore=['"Klicke mit der linken Maustaste"','"mit Hacke um Feldfrüchte"','"in einem bestimmten"','"Umkreis zu ernten"'],minecraft:enchantments={levels:{"minecraft:unbreaking":1} },minecraft:custom_data={EigWerkS.1Alle:true}]
+give @a[distance=..25] minecraft:stone_hoe[minecraft:lore=['"Klicke mit der linken Maustaste"','"mit Hacke um Feldfrüchte"','"in einem bestimmten"','"Umkreis zu ernten"'],minecraft:enchantments={levels:{"minecraft:unbreaking":2} },minecraft:custom_data={EigWerkS.1Alle:true}]
+give @a[distance=..25] minecraft:iron_hoe[minecraft:lore=['"Klicke mit der linken Maustaste"','"mit Hacke um Feldfrüchte"','"in einem bestimmten"','"Umkreis zu ernten"'],minecraft:enchantments={levels:{"minecraft:unbreaking":3} },minecraft:custom_data={EigWerkS.1Alle:true}]
+give @a[distance=..25] minecraft:golden_hoe[minecraft:lore=['"Klicke mit der linken Maustaste"','"mit Hacke um Feldfrüchte"','"in einem bestimmten"','"Umkreis zu ernten"'],minecraft:enchantments={levels:{"minecraft:unbreaking":4} },minecraft:custom_data={EigWerkS.1Alle:true}]
+give @a[distance=..25] minecraft:diamond_hoe[minecraft:lore=['"Klicke mit der linken Maustaste"','"mit Hacke um Feldfrüchte"','"in einem bestimmten"','"Umkreis zu ernten"'],minecraft:enchantments={levels:{"minecraft:unbreaking":5} },minecraft:custom_data={EigWerkS.1Alle:true}]
 
 # Den Spielmodus auf Überleben setzen.
 gamemode survival @a[distance=..25,gamemode=!survival]

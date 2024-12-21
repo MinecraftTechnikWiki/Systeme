@@ -1,5 +1,5 @@
 # Wenn Spieler das Namensschild ausgewählt haben, erhalten sie ein Etikett.
-tag @a[nbt={SelectedItem:{tag:{EigPasswS.2Generator:true} } }] add EtiPasswS.2Ausgewaehlt
+execute as @a if items entity @s weapon.* minecraft:name_tag[minecraft:custom_data~{EigPasswS.2Passwort:true}] run tag @s add EtiPasswS.2Ausgewaehlt
 
 # Spieler die das Namenschild gerade ausgewählt haben, erhalten einen Wert, der dafür sorgt, dass die Auslöser-Funktion aufgerufen wird und Spieler die noch nicht ihre Passwort-Länge eingestellt haben, erhalten den Wert 12.
 scoreboard players set @a[tag=EtiPasswS.2Ausgewaehlt,tag=!EtiPasswS.2Auswahl] PZPasswS.2Ausl -99

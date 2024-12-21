@@ -1,5 +1,5 @@
 # Der JSON-Text von der Buchseite wird in den Datenspeicher kopiert, da dort der Vergleich stattfinden kann.
-data modify storage passwort-system:v1daten "EigPasswS.1Passwort" set from entity @s SelectedItem.tag.pages[0]
+data modify storage passwort-system:v1daten "EigPasswS.1Passwort" set from entity @s SelectedItem.components.minecraft:writable_book_content.pages[0].raw
 
 # Wenn das Passwort noch nicht gesetzt wurde, wird in dem Markierer mit der gleichen Nummer wie der Spieler das Passwort vom Datenspeicher im Datenbereich des Markierers gespeichert.
 execute if entity @s[tag=!EtiPasswS.1Passwort] as @e[type=minecraft:marker,tag=EtiPasswS.1Passwort] if score @s PZPasswS.1Nr = @p PZPasswS.1Nr run data modify entity @s data."EigPasswS.1Passwort" set from storage passwort-system:v1daten "EigPasswS.1Passwort"
@@ -15,5 +15,5 @@ execute if score VarPasswS.1PasswortUngleich PZPasswS.1Nr matches 0 run tellraw 
 execute if score VarPasswS.1PasswortUngleich PZPasswS.1Nr matches 0 run tag @s[tag=EtiPasswS.1Passwort,tag=!EtiPasswS.1Angemeldet] add EtiPasswS.1Angemeldet
 
 # Wenn das Passwort noch nicht gesetzt wurde, wird nun eine Erfolgsmeldung ausgegeben, dass es gesetzt wurde und der Spieler bekommt das Etikett.
-tellraw @s[tag=!EtiPasswS.1Passwort] ["Passwort-System.1:\n",{"text":"Dein Passwort wurde festgelegt, bestätige es um dich anzumelden. Es lautet: ","color":"yellow","bold":true},{"entity":"@s","nbt":"SelectedItem.tag.pages[0]","bold":true}]
+tellraw @s[tag=!EtiPasswS.1Passwort] ["Passwort-System.1:\n",{"text":"Dein Passwort wurde festgelegt, bestätige es um dich anzumelden. Es lautet: ","color":"yellow","bold":true},{"entity":"@s","nbt":"SelectedItem.components.minecraft:writable_book_content.pages[0].raw","bold":true}]
 tag @s[tag=!EtiPasswS.1Passwort] add EtiPasswS.1Passwort

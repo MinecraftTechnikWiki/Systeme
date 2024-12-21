@@ -13,7 +13,7 @@ data remove storage passwort-system:v1daten "EigPasswS.1Grossbuchstaben"
 data remove storage passwort-system:v1daten "EigPasswS.1Sonderzeichen"
 
 # Das Buch zum Schreiben des Passwortes wird entfernt.
-clear @a minecraft:writable_book{EigPasswS.1Alle:true}
+clear @a minecraft:writable_book[minecraft:custom_data~{EigPasswS.1Alle:true}]
 
 # Die Etiketten, die im Verlauf der Passwort-Eingabe vergeben wurden, werden entfernt.
 tag @a[tag=EtiPasswS.1Nummer] remove EtiPasswS.1Nummer
@@ -23,5 +23,5 @@ tag @a[tag=EtiPasswS.1Passwort] remove EtiPasswS.1Passwort
 tag @a[tag=EtiPasswS.1Angemeldet] remove EtiPasswS.1Angemeldet
 
 # Falls das Buch auf den Boden geworfen wurde, erhält es ein Etikett und alle Objekte damit werden entfernt.
-tag @e[type=minecraft:item,nbt={Item:{tag:{EigPasswS.1Alle:true} } }] add EtiPasswS.1Alle
+execute as @e[type=minecraft:item] if items entity @s contents *[minecraft:custom_data~{EigPasswS.1Alle:true}] run kill @s
 kill @e[tag=EtiPasswS.1Alle]

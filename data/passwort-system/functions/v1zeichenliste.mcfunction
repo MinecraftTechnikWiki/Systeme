@@ -11,4 +11,3 @@ execute if score VarPasswS.1ZeichenUngleich PZPasswS.1Nr matches 0 run scoreboar
 # Wenn das Zeichen noch nicht gefunden wurde und die Funktion noch nicht ans Ende angekommen ist, wird die Funktion erneut aufgerufen.
 scoreboard players remove VarPasswS.1Liste PZPasswS.1Nr 1
 execute if score VarPasswS.1ZeichenUngleich PZPasswS.1Nr matches 1 if score VarPasswS.1Liste PZPasswS.1Nr matches 1.. run function passwort-system:v1zeichenliste
-

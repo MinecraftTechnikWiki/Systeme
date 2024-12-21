@@ -3,7 +3,7 @@
 	{
 		"icon":
 		{
-			"item":"minecraft:crossbow"
+			"id":"minecraft:crossbow"
 		},
 		"title":"Angriff!",
 		"frame":"goal",
@@ -12,7 +12,7 @@
 	"parent":"auftrag-system:vp1auftrag_3_golem",
 	"criteria":
 	{
-		"Kriterium":
+		"Befehl":
 		{
 			"trigger":"minecraft:impossible"
 		}

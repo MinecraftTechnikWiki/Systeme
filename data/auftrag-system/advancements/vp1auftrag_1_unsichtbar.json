@@ -1,7 +1,7 @@
 {
   "parent":"auftrag-system:vp1auftrag_1",
   "criteria": {
-    "requirement": {
+    "Rosenstrauch": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
         "player": [],

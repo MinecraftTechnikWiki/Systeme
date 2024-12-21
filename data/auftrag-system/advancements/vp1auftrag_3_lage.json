@@ -3,7 +3,7 @@
 	{
 		"icon":
 		{
-			"item":"minecraft:carved_pumpkin"
+			"id":"minecraft:carved_pumpkin"
 		},
 		"title":"Lagebesprechung",
 		"frame":"task",
@@ -12,7 +12,7 @@
 	"parent":"auftrag-system:vp1auftrag_3_schafe",
 	"criteria":
 	{
-		"Kriterium":
+		"Befehl":
 		{
 			"trigger":"minecraft:impossible"
 		}

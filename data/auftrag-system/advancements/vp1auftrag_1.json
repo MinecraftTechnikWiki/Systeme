@@ -3,7 +3,7 @@
 	{
 		"icon":
 		{
-			"item":"minecraft:shears"
+			"id":"minecraft:shears"
 		},
 		"title":"1. Auftrag!",
 		"frame":"task",
@@ -12,7 +12,7 @@
 	"parent":"auftrag-system:vp1auftrag",
 	"criteria":
 	{
-		"Kriterium":
+		"Befehl":
 		{
 			"trigger":"minecraft:impossible"
 		}

@@ -10,13 +10,10 @@ scoreboard objectives remove PZHungS.1GeKabj
 gamemode creative @a[distance=..15,gamemode=!creative]
 
 # Eventuell vorhandene Effekte werden entfernt.
-effect clear @a[distance=..15,nbt={ActiveEffects:[{}]}]
+effect clear @a[distance=..15,nbt={active_effects:[{}]}]
 
 # Alle Nahrungsmittel die der Spieler noch nicht gegessen hatte, werden wieder entfernt.
-clear @a minecraft:apple{EigHungS.1Alle:true}
-clear @a minecraft:cooked_porkchop{EigHungS.1Alle:true}
-clear @a minecraft:bread{EigHungS.1Alle:true}
-clear @a minecraft:cooked_cod{EigHungS.1Alle:true}
+clear @a *[minecraft:custom_data~{EigHungS.1Alle:true}]
 
 # Falls Nahrungsmittel auf dem Boden geworfen wurden, werden sie ebenfalls gelöscht.
-kill @e[type=minecraft:item,nbt={Item:{tag:{EigHungS.1Alle:true} } }]
+execute as @e[type=minecraft:item] if items entity @s contents *[minecraft:custom_data~{EigHungS.1Alle:true}] run kill @s

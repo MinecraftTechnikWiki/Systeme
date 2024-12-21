@@ -15,7 +15,7 @@ gamemode creative @a[distance=..25,gamemode=!creative]
 experience add @a[distance=..25] -30 levels
 
 # Der Rüstungsständer wird aus dem Inventar aller Spieler gelöscht.
-clear @a minecraft:armor_stand{EigZonS.1Alle:true}
+clear @a minecraft:armor_stand[minecraft:custom_data~{EigZonS.1Alle:true}]
 
 # Die eventuell vorhandenen Etiketten werden entfernt.
 tag @a[tag=EtiZonS.1Nachricht] remove EtiZonS.1Nachricht
@@ -26,7 +26,7 @@ tag @a[tag=EtiZonS.1Loeschen] remove EtiZonS.1Loeschen
 execute at @e[tag=EtiZonS.1Schild] run setblock ~ ~ ~ minecraft:air replace
 
 # Rüstungsständer auf dem Boden oder platzierte Rüstungsständer werden entfernt.
-tag @e[type=minecraft:item,nbt={Item:{tag:{EigZonS.1Alle:true} } }] add EtiZonS.1Alle
+execute as @e[type=minecraft:item] if items entity @s contents *[minecraft:custom_data~{EigZonS.1Alle:true}] run kill @s
 kill @e[tag=EtiZonS.1Alle]
 
 # Der dauerhaft geladene Chunk wird deaktiviert.

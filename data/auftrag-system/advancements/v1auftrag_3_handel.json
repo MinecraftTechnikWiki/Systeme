@@ -3,7 +3,7 @@
 	{
 		"icon":
 		{
-			"item":"minecraft:oak_fence_gate"
+			"id":"minecraft:oak_fence_gate"
 		},
 		"title":"Umzäunte Verhältnisse!",
 		"frame":"challenge",
@@ -12,7 +12,7 @@
 	"parent":"auftrag-system:v1auftrag_3_zaun",
 	"criteria":
 	{
-		"Kriterium":
+		"Befehl":
 		{
 			"trigger":"minecraft:impossible"
 		}

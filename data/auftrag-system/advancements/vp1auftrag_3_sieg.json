@@ -3,7 +3,7 @@
 	{
 		"icon":
 		{
-			"item":"minecraft:firework_rocket"
+			"id":"minecraft:firework_rocket"
 		},
 		"title":"Sieg!",
 		"frame":"challenge",
@@ -12,7 +12,7 @@
 	"parent":"auftrag-system:vp1auftrag_3_angriff",
 	"criteria":
 	{
-		"Kriterium":
+		"Befehl":
 		{
 			"trigger":"minecraft:impossible"
 		}

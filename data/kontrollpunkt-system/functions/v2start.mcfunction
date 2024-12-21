@@ -1,4 +1,4 @@
-# Das Punktestand-Ziel, für die Nummerierung der Spieler, wird erstellt.
+# Das Punkte-Ziel, für die Nummerierung der Spieler, wird erstellt.
 scoreboard objectives add PZKontPS.2Nr dummy ["Kontrollpunkt-System.2: ",{"text":"Spielernummer","bold":true}]
 
 # Ein Konstruktionsblock samt Redstone-Block werden platziert um einen Parcours zu erstellen.

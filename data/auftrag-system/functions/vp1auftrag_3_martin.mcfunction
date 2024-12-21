@@ -9,6 +9,6 @@ tag @p[distance=..3,tag=EtiAufS.p1Bereit] remove EtiAufS.p1Bereit
 # Wenn der Spieler von Klaus aus zu Martin gelaufen ist und das erste mal redet, erhält er den Fortschritt und die Eisenblöcke für den Golem.
 tag @p[distance=..3,advancements={auftrag-system:vp1auftrag_3_martin=false},scores={PZAufS.p1Reden=1..}] add EtiAufS.p1Auftrag
 advancement grant @p[distance=..3,tag=EtiAufS.p1Auftrag] only auftrag-system:vp1auftrag_3_martin
-give @p[distance=..3,tag=EtiAufS.p1Auftrag] minecraft:iron_block{EigAufS.p1Alle:true,CanPlaceOn:["minecraft:stone","minecraft:grass_block","minecraft:podzol","minecraft:coarse_dirt","minecraft:dirt","minecraft:iron_block"],display:{Lore:['"Baue damit Eisengolems!"'] } } 4
+give @p[distance=..3,tag=EtiAufS.p1Auftrag] minecraft:iron_block[minecraft:lore=['"Baue damit Eisengolems!"'],minecraft:can_place_on={blocks:["minecraft:stone","minecraft:grass_block","minecraft:podzol","minecraft:coarse_dirt","minecraft:dirt","minecraft:iron_block"]},minecraft:custom_data={EigAufS.p1Alle:true}] 4
 tellraw @p[distance=..3,tag=EtiAufS.p1Auftrag] ["",{"text":"[1/1]","color":"gray"},{"text":" «","color":"gold","bold":true},{"entity":"@e[distance=..2,type=minecraft:armor_stand,tag=EtiAufS.p1Name,sort=nearest,limit=1]","nbt":"CustomName","interpret":true},{"text":"» ","color":"gold","bold":true},{"text":"Klaus hat mir schon bescheid gegeben, dass du den Eisengolem aufstellen wirst. Hier habe ich die entsprechenden Eisenblöcke für dich.","color":"yellow"} ]
 tag @p[distance=..3,tag=EtiAufS.p1Auftrag] remove EtiAufS.p1Auftrag

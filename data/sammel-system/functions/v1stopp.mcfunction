@@ -1,4 +1,4 @@
-# Die beiden Punktestand-Ziele werden wieder entfernt.
+# Die beiden Punkte-Ziele werden wieder entfernt.
 scoreboard objectives remove PZSamS.1Eier
 scoreboard objectives remove PZSamS.1Vergl
 

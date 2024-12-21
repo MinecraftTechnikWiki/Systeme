@@ -5,7 +5,7 @@ tag @s[tag=EtiPasswS.1Angemeldet] remove EtiPasswS.1Angemeldet
 scoreboard players set @s PZPasswS.1Bei 0
 
 # Der Spieler bekommt, sofern er noch kein Buch besitzt, dass Passwort-Buch ausgehändigt. Ebenfalls bekommt er eine Benachrichtigung wie er es benutzen kann.
-give @s[nbt=!{Inventory:[{tag:{EigPasswS.1Buch:true} } ] }] minecraft:writable_book{EigPasswS.1Alle:true,EigPasswS.1Buch:true,Enchantments:[{id:-1}],display:{Name:'{"text":"Passwort-Buch","color":"dark_purple","bold":true}',Lore:['"Wähle das Buch aus"','"und öffne es"','"um in diesem die"','"Passwort-Eingabe"','"zu tätigen."'] } }
+give @s[nbt=!{Inventory:[{components:{"minecraft:custom_data":{EigPasswS.1Buch:true} } } ] }] minecraft:writable_book[minecraft:lore=['"Wähle das Buch aus"','"und öffne es"','"um in diesem die"','"Passwort-Eingabe"','"zu tätigen."'],minecraft:custom_name='{"text":"Passwort-Buch","color":"dark_purple","bold":true}',minecraft:custom_data={EigPasswS.1Alle:true,EigPasswS.1Buch:true},minecraft:enchantment_glint_override=true]
 tellraw @s ["Passwort-System.1:\n",{"text":"Wähle das Buch in der Schnellleiste aus und tätige einen Rechtsklick um das Passwort dort einzutippen.","color":"gray","bold":true}]
 
 # Das Etikett für den Beitritt wird vergeben.

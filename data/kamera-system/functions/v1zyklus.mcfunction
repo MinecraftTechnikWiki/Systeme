@@ -9,7 +9,7 @@ execute as @e[type=minecraft:armor_stand,tag=EtiKamS.1Kamera] at @s run teleport
 execute as @e[type=minecraft:armor_stand,tag=EtiKamS.1Kamera] run data modify entity @s Pose.Head[0] set from entity @s Rotation[1]
 
 # Wenn Spieler den Stock ausgewählt haben, wird ein Etikett vergeben.
-tag @a[nbt={SelectedItem:{tag:{EigKamS.1Monitor:true} } }] add EtiKamS.1Ausgewaehlt
+execute as @a if items entity @s weapon.* *[minecraft:custom_data~{EigKamS.1Monitor:true}] run tag @s add EtiKamS.1Ausgewaehlt
 
 # Wenn Spieler gerade erst den Stock ausgewählt haben, wird ihnen der Auslöser-Wert auf einen Wert gesetzt der nicht null ist.
 scoreboard players set @a[tag=EtiKamS.1Ausgewaehlt,tag=!EtiKamS.1Auswahl] PZKamS.1Ausl -99

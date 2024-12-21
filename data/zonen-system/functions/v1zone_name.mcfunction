@@ -29,10 +29,10 @@ scoreboard players operation @s PZZonS.1ZonenNr = @p[tag=EtiZonS.1Spieler] PZZon
 execute as @e[type=minecraft:armor_stand,tag=EtiZonS.1Zone] if score @s PZZonS.1ZonenNr = @p[tag=EtiZonS.1Spieler] PZZonS.1Nr run scoreboard players add @e[type=minecraft:armor_stand,tag=EtiZonS.1Name,sort=nearest,limit=1] PZZonS.1Nr 1
 
 # Von der Position der Partikelwolke bei der ein Schild steht, werden die Daten des Spieler-Namens und des Zonen-Rüstungsständers und der Zonen-Nummer zusammengefügt und als Text gespeichert.
-execute at @e[tag=EtiZonS.1Schild,sort=nearest,limit=1] run data merge block ~ ~ ~ {Text1:'[{"selector":"@p[tag=EtiZonS.1Spieler]","color":"red","bold":true},{"text":"\'s","color":"red","bold":true},{"entity":"@e[tag=EtiZonS.1Name,sort=nearest,limit=1]","nbt":"CustomName","interpret":true},{"text":"#","color":"dark_purple","bold":true},{"score":{"name":"@e[tag=EtiZonS.1Name,sort=nearest,limit=1]","objective":"PZZonS.1Nr"},"color":"dark_purple","bold":true}]'}
+execute at @e[tag=EtiZonS.1Schild,sort=nearest,limit=1] run data merge block ~ ~ ~ {front_text:{messages:['[{"selector":"@p[tag=EtiZonS.1Spieler]","color":"red","bold":true},{"text":"\'s","color":"red","bold":true},{"entity":"@e[tag=EtiZonS.1Name,sort=nearest,limit=1]","nbt":"CustomName","interpret":true},{"text":"#","color":"dark_purple","bold":true},{"score":{"name":"@e[tag=EtiZonS.1Name,sort=nearest,limit=1]","objective":"PZZonS.1Nr"},"color":"dark_purple","bold":true}]','""','""','""']} }
 
 # Der zusammengesetzte Namen im Schild, wird in den Namen des Rüstungsständers gespeichert.
-execute at @e[tag=EtiZonS.1Schild,sort=nearest,limit=1] run data modify entity @s CustomName set from block ~ ~ ~ Text1
+execute at @e[tag=EtiZonS.1Schild,sort=nearest,limit=1] run data modify entity @s CustomName set from block ~ ~ ~ front_text.messages[0]
 
 # Die Etiketten werden wieder entfernt.
 tag @p[tag=EtiZonS.1Spieler] remove EtiZonS.1Spieler

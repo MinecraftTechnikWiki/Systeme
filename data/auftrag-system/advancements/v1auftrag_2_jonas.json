@@ -3,7 +3,7 @@
 	{
 		"icon":
 		{
-			"item":"minecraft:leather_boots"
+			"id":"minecraft:leather_boots"
 		},
 		"title":"Gefunden!",
 		"frame":"goal",
@@ -12,7 +12,7 @@
 	"parent":"auftrag-system:v1auftrag_2_bill",
 	"criteria":
 	{
-		"Kriterium":
+		"Befehl":
 		{
 			"trigger":"minecraft:impossible"
 		}

@@ -1,8 +1,8 @@
 # Wenn der Spieler keinen der Farbstoffe in der Hand hält, bekommt er den Wert null, ansonsten einen von drei weiteren Werten.
-scoreboard players set @a[distance=..25,nbt=!{SelectedItem:{tag:{EigMausKS.3Alle:true} } }] PZMausKS.3Klick 0
-scoreboard players set @a[distance=..25,nbt={SelectedItem:{id:"minecraft:lime_dye",tag:{EigMausKS.3Alle:true} } }] PZMausKS.3Klick 1
-scoreboard players set @a[distance=..25,nbt={SelectedItem:{id:"minecraft:orange_dye",tag:{EigMausKS.3Alle:true} } }] PZMausKS.3Klick 2
-scoreboard players set @a[distance=..25,nbt={SelectedItem:{id:"minecraft:red_dye",tag:{EigMausKS.3Alle:true} } }] PZMausKS.3Klick 3
+scoreboard players set @a[distance=..25,nbt=!{SelectedItem:{components:{"minecraft:custom_data":{EigMausKS.3Alle:true} } } }] PZMausKS.3Klick 0
+scoreboard players set @a[distance=..25,nbt={SelectedItem:{id:"minecraft:lime_dye",components:{"minecraft:custom_data":{EigMausKS.3Alle:true} } } }] PZMausKS.3Klick 1
+scoreboard players set @a[distance=..25,nbt={SelectedItem:{id:"minecraft:orange_dye",components:{"minecraft:custom_data":{EigMausKS.3Alle:true} } } }] PZMausKS.3Klick 2
+scoreboard players set @a[distance=..25,nbt={SelectedItem:{id:"minecraft:red_dye",components:{"minecraft:custom_data":{EigMausKS.3Alle:true} } } }] PZMausKS.3Klick 3
 
 # Wenn der Spieler keinen Farbstoff in der Hand hält, wird der Rüstungsständer entfernt, ansonsten wird er erzeugt und vor dem Spieler teleportiert.
 execute at @a[distance=..25,scores={PZMausKS.3Klick=0}] run kill @e[distance=..2,type=minecraft:armor_stand,tag=EtiMausKS.3Sensor,sort=nearest,limit=1]

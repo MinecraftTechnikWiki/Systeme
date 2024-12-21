@@ -3,7 +3,7 @@
 	{
 		"icon":
 		{
-			"item":"minecraft:beetroot"
+			"id":"minecraft:beetroot"
 		},
 		"title":"Handel mit Klaus!",
 		"frame":"challenge",
@@ -12,7 +12,7 @@
 	"parent":"auftrag-system:vp1auftrag_2_nahrung",
 	"criteria":
 	{
-		"Kriterium":
+		"Befehl":
 		{
 			"trigger":"minecraft:impossible"
 		}

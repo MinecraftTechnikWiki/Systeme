@@ -3,7 +3,7 @@
 	{
 		"icon":
 		{
-			"item":"minecraft:shears"
+			"id":"minecraft:shears"
 		},
 		"title":"Geschoren wird jeder!",
 		"frame":"task",
@@ -11,12 +11,12 @@
 	},
   "parent":"auftrag-system:vp1auftrag_3_ralf",
   "criteria": {
-    "requirement": {
+    "Inventar": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
         "items": [
           {
-            "item": "minecraft:white_wool"
+            "items": "minecraft:white_wool"
           }
         ]
       }

@@ -7,10 +7,10 @@ execute positioned ~ ~-0.5 ~3 run tellraw @a[distance=1..,tag=!EtiPasswS.1Angeme
 execute positioned ~ ~-0.5 ~3 run teleport @a[distance=1..,tag=!EtiPasswS.1Angemeldet] ~ ~ ~
 
 # Wenn Spieler das Buch ausgewählt haben, erhalten sie ein Etikett.
-tag @a[nbt={SelectedItem:{tag:{EigPasswS.1Buch:true} } }] add EtiPasswS.1Ausgewaehlt
+execute as @a if items entity @s weapon.* *[minecraft:custom_data~{EigPasswS.1Buch:true}] run tag @s add EtiPasswS.1Ausgewaehlt
 
 # Wenn das Buch ausgewählt ist und sie ins Buch etwas geschrieben haben, wird die Längen-Funktion aufgerufen.
-execute as @a[tag=EtiPasswS.1Ausgewaehlt] if data entity @s SelectedItem.tag.pages run function passwort-system:v1laenge
+execute as @a[tag=EtiPasswS.1Ausgewaehlt] if data entity @s SelectedItem.components.minecraft:writable_book_content.pages run function passwort-system:v1laenge
 
 # Wenn Spieler das Buch gerade auswählen, wird ihnen noch eine Nachricht geschickt.
 tellraw @a[tag=EtiPasswS.1Ausgewaehlt,tag=!EtiPasswS.1Auswahl] ["Passwort-System.1:\n",{"text":"Öffne das Buch und tippe in ihm das Passwort ein. Achte darauf dass sowohl Ziffern, Kleinbuchstaben, Großsbuchstaben und Sonderzeichen enthalten sind. Ebenso muss es mindestens 12 Zeichen lang sein.","color":"yellow","bold":true}]

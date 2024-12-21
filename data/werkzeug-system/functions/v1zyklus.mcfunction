@@ -1,11 +1,11 @@
-# Etikette werden vergeben, falls man Ackerpflanzen abbaut.
+# Etikette werden vergeben, falls man Feldfrüchte abbaut.
 tag @a[scores={PZWerkS.1Weizen=1..}] add EtiWerkS.1Ernte
 tag @a[scores={PZWerkS.1Karotte=1..}] add EtiWerkS.1Ernte
 tag @a[scores={PZWerkS.1Kartoff=1..}] add EtiWerkS.1Ernte
 tag @a[scores={PZWerkS.1Bete=1..}] add EtiWerkS.1Ernte
 
 # Nur für die Spieler wird die Funktion aufgerufen, die tatsächlich eine Ackerpflanze geerntet haben.
-execute as @a[tag=EtiWerkS.1Ernte] run function werkzeug-system:v1hacke_stufe
+execute as @a[tag=EtiWerkS.1Ernte] run function werkzeug-system:v1hacke
 
 # Den Punktestand für das Ernten der Ackerpflanze wieder zurücksetzen.
 scoreboard players set @a[tag=EtiWerkS.1Ernte] PZWerkS.1Weizen 0

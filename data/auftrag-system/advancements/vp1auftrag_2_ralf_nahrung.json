@@ -1,7 +1,7 @@
 {
   "display": {
     "icon": {
-      "item": "minecraft:wheat"
+      "id": "minecraft:wheat"
     },
     "title": "Ernten!",
     "description": "Ernte Weizen und rote Bete!",
@@ -9,40 +9,40 @@
   },
   "parent":"auftrag-system:vp1auftrag_2_ralf_anbau",
   "criteria": {
-    "Kriterium1": {
+    "Feldfruechte1": {
       "trigger": "minecraft:impossible"
     },
-    "Kriterium2": {
+    "Feldfruechte2": {
       "trigger": "minecraft:impossible"
     },
-    "Kriterium3": {
+    "Feldfruechte3": {
       "trigger": "minecraft:impossible"
     },
-    "Kriterium4": {
+    "Feldfruechte4": {
       "trigger": "minecraft:impossible"
     },
-    "Kriterium5": {
+    "Feldfruechte5": {
       "trigger": "minecraft:impossible"
     },
-    "Kriterium6": {
+    "Feldfruechte6": {
       "trigger": "minecraft:impossible"
     },
-    "Kriterium7": {
+    "Feldfruechte7": {
       "trigger": "minecraft:impossible"
     },
-    "Kriterium8": {
+    "Feldfruechte8": {
       "trigger": "minecraft:impossible"
     },
-    "Kriterium9": {
+    "Feldfruechte9": {
       "trigger": "minecraft:impossible"
     },
-    "Kriterium10": {
+    "Feldfruechte10": {
       "trigger": "minecraft:impossible"
     },
-    "Kriterium11": {
+    "Feldfruechte11": {
       "trigger": "minecraft:impossible"
     },
-    "Kriterium12": {
+    "Feldfruechte12": {
       "trigger": "minecraft:impossible"
     }
   }

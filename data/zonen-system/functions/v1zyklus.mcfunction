@@ -5,7 +5,7 @@ execute as @a unless score @s PZZonS.1Nr = @s PZZonS.1Nr store result score @s P
 execute as @e[type=minecraft:armor_stand,tag=EtiZonS.1Zone,name="-Zone"] at @s run function zonen-system:v1zone_name
 
 # Wenn der Spieler den Rüstungsständer ausgewählt hat, erhält er ein Etikett.
-tag @a[nbt={SelectedItem:{tag:{EigZonS.1Alle:true} } }] add EtiZonS.1Ausgewaehlt
+execute as @a if items entity @s weapon.* *[minecraft:custom_data~{EigZonS.1Alle:true}] run tag @s add EtiZonS.1Ausgewaehlt
 
 # Wenn der Spieler gerade den Rüstungsständer ausgewählt hat, wird sein Auslöser-Wert gesetzt, damit er die Funktion lädt.
 scoreboard players set @a[tag=EtiZonS.1Ausgewaehlt,tag=!EtiZonS.1Auswahl] PZZonS.1Ausl -99

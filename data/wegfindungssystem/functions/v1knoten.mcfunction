@@ -5,7 +5,7 @@
 #execute if entity @e[tag=EtiWegFS.1Ziel,distance=..0.99] run tag @s add EtiWegFS.1Fertig
 
 # Wenn der eigene Rüstungsständer keines von zwei Etiketten besitzt, so schaut er Richtung Ziel und die nächste zentrische Position aus wird angepeilt um dort zu prüfen ob sich dort nicht schon ein Knoten-Rüstungsständer befindet. Falls nicht wird einer erzeugt.
-#execute if entity @s[tag=!EtiWegFS.1NichtSpawnen,tag=!EtiWegFS.1Hindernis] facing entity @e[tag=EtiWegFS.1Ziel] feet anchored feet align xyz positioned ~0.5 ~ ~0.5 positioned ^ ^ ^1 anchored feet align xyz positioned ~0.5 ~0.5 ~0.5 unless entity @e[tag=EtiWegFS.1Knoten,distance=..0.99] run summon minecraft:armor_stand ~ ~ ~ {Small:true,NoGravity:true,Marker:true,Invisible:true,Tags:["EtiWegFS.1Alle","EtiWegFS.1NrFehlt","EtiWegFS.1Knoten"],ArmorItems:[{},{},{},{id:"minecraft:cyan_concrete",Count:1b}]}
+#execute if entity @s[tag=!EtiWegFS.1NichtSpawnen,tag=!EtiWegFS.1Hindernis] facing entity @e[tag=EtiWegFS.1Ziel] feet anchored feet align xyz positioned ~0.5 ~ ~0.5 positioned ^ ^ ^1 anchored feet align xyz positioned ~0.5 ~0.5 ~0.5 unless entity @e[tag=EtiWegFS.1Knoten,distance=..0.99] run summon minecraft:armor_stand ~ ~ ~ {Small:true,NoGravity:true,Marker:true,Invisible:true,Tags:["EtiWegFS.1Alle","EtiWegFS.1NrFehlt","EtiWegFS.1Knoten"],ArmorItems:[{},{},{},{id:"minecraft:cyan_concrete",count:1}]}
 
 # Wenn die Nummer bei einem oder mehreren Knoten fehlt, wird der aktuelle Wert mit dem Wert der Vorgänger-Variable addiert und dem übergeben, dem die Nummer fehlt.
 #execute store result score @e[tag=EtiWegFS.1NrFehlt] PZWegFS.1Wert run scoreboard players operation @s PZWegFS.1Wert += VarWegFS.1Vorgaenger PZWegFS.1Wert
@@ -16,15 +16,63 @@
 
 #tag @e[distance=..1,type=minecraft:armor_stand,tag=EtiWegFS.1Ziel,tag=!EtiWegFS.1Erreicht,sort=nearest,limit=1] add EtiWegFS.1Erreicht
 
+
+
+
+execute store result score VarWegFS.1X PZWegFS.1Wert run data get entity @e[type=minecraft:armor_stand,tag=EtiWegFS.1Ziel,limit=1] Pos[0] 1
+execute store result score VarWegFS.1Z PZWegFS.1Wert run data get entity @e[type=minecraft:armor_stand,tag=EtiWegFS.1Ziel,limit=1] Pos[2] 1
+
+execute store result score VarWegFS.1DeltaX PZWegFS.1Wert run data get entity @s Pos[0] 1
+execute store result score VarWegFS.1DeltaZ PZWegFS.1Wert run data get entity @s Pos[2] 1
+
+scoreboard players operation VarWegFS.1DeltaX PZWegFS.1Wert -= VarWegFS.1X PZWegFS.1Wert
+scoreboard players operation VarWegFS.1DeltaZ PZWegFS.1Wert -= VarWegFS.1Z PZWegFS.1Wert
+
+
+
+
 summon minecraft:marker ~1 ~ ~ {Tags:["EtiWegFS.1Alle","EtiWegFS.1Position"]}
 summon minecraft:marker ~-1 ~ ~ {Tags:["EtiWegFS.1Alle","EtiWegFS.1Position"]}
 summon minecraft:marker ~ ~ ~1 {Tags:["EtiWegFS.1Alle","EtiWegFS.1Position"]}
 summon minecraft:marker ~ ~ ~-1 {Tags:["EtiWegFS.1Alle","EtiWegFS.1Position"]}
 
-summon minecraft:marker ~1 ~ ~1 {Tags:["EtiWegFS.1Alle","EtiWegFS.1Position"]}
-summon minecraft:marker ~-1 ~ ~1 {Tags:["EtiWegFS.1Alle","EtiWegFS.1Position"]}
-summon minecraft:marker ~-1 ~ ~-1 {Tags:["EtiWegFS.1Alle","EtiWegFS.1Position"]}
-summon minecraft:marker ~1 ~ ~-1 {Tags:["EtiWegFS.1Alle","EtiWegFS.1Position"]}
+#summon minecraft:marker ~1 ~ ~1 {Tags:["EtiWegFS.1Alle","EtiWegFS.1Position"]}
+#summon minecraft:marker ~-1 ~ ~1 {Tags:["EtiWegFS.1Alle","EtiWegFS.1Position"]}
+#summon minecraft:marker ~-1 ~ ~-1 {Tags:["EtiWegFS.1Alle","EtiWegFS.1Position"]}
+#summon minecraft:marker ~1 ~ ~-1 {Tags:["EtiWegFS.1Alle","EtiWegFS.1Position"]}
+
+
+execute at @e[distance=..1.5,type=minecraft:marker,tag=EtiWegFS.1Position,sort=nearest,limit=8] unless entity @e[type=minecraft:armor_stand,tag=EtiWegFS.1Knoten] run summon minecraft:armor_stand ~ ~ ~ {Tags:["EtiWegFS.1Alle","EtiWegFS.1Knoten"]}
+
+execute at @e[distance=..1.5,type=minecraft:armor_stand,tag=EtiWegFS.1Knoten,sort=nearest,limit=4] run teleport @e[distance=..1.5,type=minecraft:armor_stand,tag=EtiWegFS.1Knoten,sort=nearest,limit=8] ~ ~ ~ facing entity @s
+
+scoreboard players set @e[distance=..1.5,type=minecraft:armor_stand,tag=EtiWegFS.1Knoten,sort=nearest,limit=4] PZWegFS.1Wert 10
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+teleport @s ~ ~ ~ facing entity @e[type=minecraft:armor_stand,tag=EtiWegFS.1Ziel,tag=!EtiWegFS.1Erreicht,sort=nearest,limit=1] feet
+
+
+
+
+
 
 teleport @s ~ ~ ~ facing entity @e[type=minecraft:armor_stand,tag=EtiWegFS.1Ziel,tag=!EtiWegFS.1Erreicht,sort=nearest,limit=1] feet
 
@@ -93,7 +141,7 @@ execute store result score VarWegFS.1Neigung PZWegFS.1Wert run data get entity @
 
 
 
-execute at @s positioned ^ ^ ^1 at @e[distance=..0.5,type=minecraft:marker,tag=EtiWegFS.1Position,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Small:true,NoGravity:true,Marker:true,Invisible:true,Tags:["EtiWegFS.1Alle","EtiWegFS.1Knoten"],ArmorItems:[{},{},{},{id:"minecraft:cyan_concrete",Count:1b}]}
+execute at @s positioned ^ ^ ^1 at @e[distance=..0.5,type=minecraft:marker,tag=EtiWegFS.1Position,limit=1] run summon minecraft:armor_stand ~ ~ ~ {Small:true,NoGravity:true,Marker:true,Invisible:true,Tags:["EtiWegFS.1Alle","EtiWegFS.1Knoten"],ArmorItems:[{},{},{},{id:"minecraft:cyan_concrete",count:1}]}
 
 kill @e[type=minecraft:marker,tag=EtiWegFS.1Knoten,sort=nearest,limit=4]
 
@@ -101,5 +149,3 @@ tag @s remove EtiWegFS.1Knoten
 
 
 #say knoten
-
-

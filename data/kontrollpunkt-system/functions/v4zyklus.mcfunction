@@ -84,6 +84,6 @@ execute as @e[type=minecraft:armor_stand,tag=EtiKontPS.4Kontrollpunkt] at @s run
 execute as @e[type=minecraft:armor_stand,tag=EtiKontPS.4Kontrollpunkt] at @s run scoreboard players set @a[distance=..2,gamemode=spectator,tag=!EtiKontPS.4Nachricht,scores={PZKontPS.4Wert=-1}] PZKontPS.4Wert -2
 
 # Um den Kontrollpunkt zu entfernen wirft man einen Kontrollpunkt in Form eines Rüstungsständer in die Nähe des Kontrollpunktes, so verschwindet er und man erhält ihn in dem Drop
-execute at @e[type=minecraft:armor_stand,tag=EtiKontPS.4Kontrollpunkt] run data merge entity @e[distance=..3,type=minecraft:item,nbt={Item:{id:"minecraft:armor_stand",Count:1b,tag:{kontrollpunkt-system:"v4gegenstand"} } },sort=nearest,limit=1] {Item:{Count:2b},Tags:["EtiKontPS.4Gegenstand"]}
+execute at @e[type=minecraft:armor_stand,tag=EtiKontPS.4Kontrollpunkt] run data merge entity @e[distance=..3,type=minecraft:item,nbt={Item:{id:"minecraft:armor_stand",count:1,components:{"minecraft:custom_data":{EigKontPS.4Alle:Alle} } } },sort=nearest,limit=1] {Item:{count:2},Tags:["EtiKontPS.4Gegenstand"]}
 execute at @e[type=minecraft:armor_stand,tag=EtiKontPS.4Kontrollpunkt] if entity @e[distance=..3,type=minecraft:item,tag=EtiKontPS.4Gegenstand] run fill ~-4 ~ ~-4 ~4 ~ ~4 minecraft:air replace
 execute as @e[type=minecraft:armor_stand,tag=EtiKontPS.4Kontrollpunkt] at @s if entity @e[distance=..3,type=minecraft:item,tag=EtiKontPS.4Gegenstand] run kill @s

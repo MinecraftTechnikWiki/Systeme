@@ -28,11 +28,11 @@ execute as @a[team=TMKontPS.3BLAU] at @s if block ~ ~ ~ minecraft:light_weighted
 
 # Wenn der Spieler auf Diamantblöcke läuft oder fällt, erhält den Wert eins, welchen er auch bekommen würde, wenn er das Totem aus dem Inventar durch Q wirft. Anschließend wird das Totem in seiner Umgebung entfernt und der Spieler wird zu dem Kontrollpunkt zurück teleportiert.
 execute as @a[distance=..35,team=!] at @s if block ~ ~-1 ~ minecraft:diamond_block run scoreboard players set @s PZKontPS.3Wurf 1
-execute at @a[scores={PZKontPS.3Wurf=1..}] run kill @e[distance=..3,type=item,nbt={Item:{tag:{kontrollpunkt-system:"v3gegenstand"} } },sort=nearest,limit=1]
-clear @a[scores={PZKontPS.3Wurf=1..}] minecraft:totem_of_undying{kontrollpunkt-system:"v3gegenstand"}
+execute at @a[scores={PZKontPS.3Wurf=1..}] run kill @e[distance=..3,type=item,nbt={Item:{components:{"minecraft:custom_data":{EigKontPS.3Alle:Alle} } } },sort=nearest,limit=1]
+clear @a[scores={PZKontPS.3Wurf=1..}] minecraft:totem_of_undying[minecraft:custom_data~{EigKontPS.3Alle:Alle}]
 teleport @a[team=TMKontPS.3ROT,scores={PZKontPS.3Wurf=1..}] @e[type=minecraft:armor_stand,tag=EtiKontPS.3TeamROT,tag=!EtiKontPS.3Etappe,sort=nearest,limit=1]
 teleport @a[team=TMKontPS.3BLAU,scores={PZKontPS.3Wurf=1..}] @e[type=minecraft:armor_stand,tag=EtiKontPS.3TeamBLAU,tag=!EtiKontPS.3Etappe,sort=nearest,limit=1]
 
 # Spieler die das Totem geworfen haben, erhalten das Totem in ihr Inventar zurück und der Wert wird wieder auf null gesetzt.
-item replace entity @a[scores={PZKontPS.3Wurf=1..}] weapon.mainhand with minecraft:totem_of_undying{kontrollpunkt-system:"v3gegenstand",display:{Name:'{"text":"Zurückkehren","color":"yellow","bold":true}',Lore:['"Wirf den Gegenstand mit Q"','"um zum letzten"','"Kontrollpunkt zurück zu kehren"']} }
+item replace entity @a[scores={PZKontPS.3Wurf=1..}] weapon.mainhand with minecraft:totem_of_undying[minecraft:lore=['"Wirf den Gegenstand mit Q"','"um zum letzten"','"Kontrollpunkt zurück zu kehren"'],minecraft:custom_name='{"text":"Zurückkehren","color":"yellow","bold":true}',minecraft:custom_data={EigKontPS.3Alle:"Alle"}]
 scoreboard players set @a[scores={PZKontPS.3Wurf=1..}] PZKontPS.3Wurf 0

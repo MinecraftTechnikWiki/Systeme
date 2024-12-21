@@ -1,6 +1,3 @@
-
-#give @a[distance=..15] minecraft:writable_book{EigWahlS.1Alle:true,EigWahlS.1Buch:true,display:{Name:'{"text":"Wahlmöglichkeiten","color":"dark_purple","bold":true}',Lore:['"Tippe in das Buch"','"einen Eintrag der zur"','"Wahl hinzugefügt werden soll."'] } }
-
 # Es werden zwei Punkte-Ziele erstellt, welche für den Auslöser und das Wahl-Ergebnis genutzt werden.
 scoreboard objectives add PZWahlS.1Ausl trigger ["Wahl-System.1: ",{"text":"Auslöser für Nachrichten","bold":true}]
 scoreboard objectives add PZWahlS.1Wahl dummy ["Wahl-System.1: ",{"text":"Wahl abgestimmt","bold":true}]
@@ -9,9 +6,9 @@ scoreboard objectives add PZWahlS.1Wahl dummy ["Wahl-System.1: ",{"text":"Wahl a
 scoreboard players set VarWahlS.1Sekunde PZWahlS.1Wahl 15
 
 # Spieler im Umkreis von 15 Blöcken erhalten ein Buch mit Verzauberungsschimmer.
-give @a[distance=..15] minecraft:book{EigWahlS.1Alle:true,EigWahlS.1Wahl:true,Enchantments:[{id:-1}],display:{Name:'{"text":"Wahl","color":"dark_purple","bold":true}',Lore:['"Wähle das Buch aus"','"um die Stimme"','"für die Wahl zu vergeben."'] } }
+give @a[distance=..15] minecraft:book[minecraft:lore=['"Wähle das Buch aus"','"um die Stimme"','"für die Wahl zu vergeben."'],minecraft:custom_name='{"text":"Wahl","color":"dark_purple","bold":true}',minecraft:custom_data={EigWahlS.1Alle:true,EigWahlS.1Wahl:true},minecraft:enchantment_glint_override=true]
 
-# Es werden fünf Rüstungsständer ezeugt die die zu wählenden Objekte darstellen. Hierbei bekommen alle einen Wert aufsteigend von eins bis fünf.
+# Es werden fünf Markierer erzeugt die die zu wählenden Objekte darstellen. Hierbei bekommen alle einen Wert aufsteigend von eins bis fünf.
 summon minecraft:marker ~ ~ ~ {CustomName:'{"text":"Buch","color":"gray","bold":true}',Tags:["EtiWahlS.1Alle","EtiWahlS.1Wahl"]}
 scoreboard players add @e[type=minecraft:marker,tag=EtiWahlS.1Wahl] PZWahlS.1Ausl 1
 

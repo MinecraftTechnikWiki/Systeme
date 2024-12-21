@@ -3,7 +3,7 @@
 	{
 		"icon":
 		{
-			"item":"minecraft:shield"
+			"id":"minecraft:shield"
 		},
 		"title":"Starke Verteidigung!",
 		"frame":"goal",
@@ -11,7 +11,7 @@
 	},
 	"parent":"auftrag-system:vp1auftrag_3_lage",
   "criteria": {
-    "requirement": {
+    "Eisengolem": {
       "trigger": "minecraft:summoned_entity",
       "conditions": {
         "entity": {

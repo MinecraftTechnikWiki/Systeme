@@ -3,7 +3,7 @@
 	{
 		"icon":
 		{
-			"item":"minecraft:iron_block"
+			"id":"minecraft:iron_block"
 		},
 		"title":"Rede mit Martin!",
 		"frame":"goal",
@@ -12,7 +12,7 @@
 	"parent":"auftrag-system:vp1auftrag_3_martin",
 	"criteria":
 	{
-		"Kriterium":
+		"Befehl":
 		{
 			"trigger":"minecraft:impossible"
 		}

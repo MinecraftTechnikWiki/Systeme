@@ -4,3 +4,7 @@ execute at @e[type=minecraft:villager,tag=EtiAufS.1Bill] run particle minecraft:
 execute at @e[type=minecraft:villager,tag=EtiAufS.1Bill] run fill ~-3 ~ ~-3 ~3 ~ ~3 minecraft:oak_fence replace
 execute at @e[type=minecraft:villager,tag=EtiAufS.1Bill] run fill ~-2 ~ ~-2 ~2 ~ ~2 minecraft:air replace
 execute at @e[type=minecraft:villager,tag=EtiAufS.1Bill] run setblock ~3 ~ ~ minecraft:oak_fence_gate[facing=east,open=true] replace
+
+# Titelnachricht für das Erledigen der Aufträge.
+title @a[advancements={auftrag-system:v1auftrag_3_handel=true}] title ["",{"text":"Aufträge geschafft"}]
+title @a[advancements={auftrag-system:v1auftrag_3_handel=true}] subtitle ["",{"text":"Schließe alles ab!","color":"yellow","bold":true}]

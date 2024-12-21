@@ -3,7 +3,7 @@
 	{
 		"icon":
 		{
-			"item":"minecraft:bowl"
+			"id":"minecraft:bowl"
 		},
 		"title":"1. Auftrag!",
 		"frame":"task",
@@ -12,7 +12,7 @@
 	"parent":"auftrag-system:v1auftrag",
 	"criteria":
 	{
-		"Kriterium":
+		"Befehl":
 		{
 			"trigger":"minecraft:impossible"
 		}

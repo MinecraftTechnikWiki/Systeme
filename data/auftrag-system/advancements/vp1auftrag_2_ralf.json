@@ -3,7 +3,7 @@
 	{
 		"icon":
 		{
-			"item":"minecraft:chest"
+			"id":"minecraft:chest"
 		},
 		"title":"Hungriger Schmied!",
 		"frame":"task",
@@ -12,7 +12,7 @@
 	"parent":"auftrag-system:vp1auftrag_2",
 	"criteria":
 	{
-		"Kriterium":
+		"Befehl":
 		{
 			"trigger":"minecraft:impossible"
 		}

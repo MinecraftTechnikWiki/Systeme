@@ -3,7 +3,7 @@
 	{
 		"icon":
 		{
-			"item":"minecraft:bread"
+			"id":"minecraft:bread"
 		},
 		"title":"Weizen-Brot!",
 		"frame":"goal",
@@ -12,7 +12,7 @@
 	"parent":"auftrag-system:vp1auftrag_2_ralf_nahrung",
 	"criteria":
 	{
-		"Kriterium":
+		"Befehl":
 		{
 			"trigger":"minecraft:impossible"
 		}

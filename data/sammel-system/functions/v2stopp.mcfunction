@@ -1,4 +1,4 @@
-# Die drei Punktestand-Ziele werden entfernt
+# Die drei Punkte-Ziele werden entfernt
 scoreboard objectives remove PZSamS.2Wurf
 scoreboard objectives remove PZSamS.2Nr
 scoreboard objectives remove PZSamS.2Anz
@@ -11,16 +11,7 @@ tag @a[tag=EtiSamS.2BeimEi] remove EtiSamS.2BeimEi
 tag @a[tag=EtiSamS.2NeuesEi] remove EtiSamS.2NeuesEi
 
 # Alle Spawn-Eier werden aus dem Inventar gelöscht.
-clear @a minecraft:creeper_spawn_egg{EigSamS.2Alle:true}
-clear @a minecraft:zombie_spawn_egg{EigSamS.2Alle:true}
-clear @a minecraft:skeleton_spawn_egg{EigSamS.2Alle:true}
-clear @a minecraft:witch_spawn_egg{EigSamS.2Alle:true}
-clear @a minecraft:sheep_spawn_egg{EigSamS.2Alle:true}
-clear @a minecraft:mooshroom_spawn_egg{EigSamS.2Alle:true}
-clear @a minecraft:rabbit_spawn_egg{EigSamS.2Alle:true}
-clear @a minecraft:silverfish_spawn_egg{EigSamS.2Alle:true}
-clear @a minecraft:guardian_spawn_egg{EigSamS.2Alle:true}
-clear @a minecraft:creeper_spawn_egg{EigSamS.2Alle:true}
+clear @a *[minecraft:custom_data~{EigSamS.2Alle:true}]
 
-# Alle Sammel-Aier auf dem Boden werden entfernt.
+# Alle Sammel-Eier auf dem Boden werden entfernt.
 kill @e[tag=EtiSamS.2Alle]

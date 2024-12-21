@@ -1,23 +1,22 @@
 {
-	"display":
-	{
-		"icon":
-		{
-			"item":"minecraft:farmland"
-		},
-		"title":"Bestelle einen Acker!",
-		"frame":"task",
-		"description":"Pflüge den Garten um."
+	"display": {
+	  "icon": {
+		"id": "minecraft:farmland"
+	  },
+	  "title": "Bestelle einen Acker!",
+	  "description": "Pflüge den Garten mit der Hacke um.",
+	  "frame": "task"
 	},
-	"parent":"auftrag-system:vp1auftrag_2_ralf",
-	"criteria":
-	{
-		"Kriterium":
-		{
-      "trigger": "minecraft:enter_block",
-      "conditions": {
-        "block": "minecraft:farmland"
-      }
+	"parent": "auftrag-system:vp1auftrag_2_ralf",
+	"criteria": {
+	  "Ackerboden": {
+		"trigger": "minecraft:enter_block",
+		"conditions": {
+		  "block": "minecraft:farmland"
 		}
+	  }
+	},
+	"rewards": {
+	  "function": "auftrag-system:vp1auftrag_2_ralf_acker"
 	}
 }

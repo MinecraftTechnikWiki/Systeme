@@ -3,7 +3,7 @@
 	{
 		"icon":
 		{
-			"item":"minecraft:lead"
+			"id":"minecraft:lead"
 		},
 		"title":"An die Leinen!",
 		"frame":"task",
@@ -12,7 +12,7 @@
 	"parent":"auftrag-system:vp1auftrag_3",
 	"criteria":
 	{
-		"Kriterium":
+		"Befehl":
 		{
 			"trigger":"minecraft:impossible"
 		}

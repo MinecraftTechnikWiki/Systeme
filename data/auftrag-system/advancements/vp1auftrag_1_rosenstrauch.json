@@ -1,7 +1,7 @@
 {
   "display": {
     "icon": {
-      "item": "minecraft:rose_bush"
+      "id": "minecraft:rose_bush"
     },
     "title": "Pflücken!",
     "description": "Finde und sammle alle 12 Rosensträucher!",
@@ -9,40 +9,40 @@
   },
   "parent":"auftrag-system:vp1auftrag_1",
   "criteria": {
-    "Kriterium1": {
+    "Rosenstrauch1": {
       "trigger": "minecraft:impossible"
     },
-    "Kriterium2": {
+    "Rosenstrauch2": {
       "trigger": "minecraft:impossible"
     },
-    "Kriterium3": {
+    "Rosenstrauch3": {
       "trigger": "minecraft:impossible"
     },
-    "Kriterium4": {
+    "Rosenstrauch4": {
       "trigger": "minecraft:impossible"
     },
-    "Kriterium5": {
+    "Rosenstrauch5": {
       "trigger": "minecraft:impossible"
     },
-    "Kriterium6": {
+    "Rosenstrauch6": {
       "trigger": "minecraft:impossible"
     },
-    "Kriterium7": {
+    "Rosenstrauch7": {
       "trigger": "minecraft:impossible"
     },
-    "Kriterium8": {
+    "Rosenstrauch8": {
       "trigger": "minecraft:impossible"
     },
-    "Kriterium9": {
+    "Rosenstrauch9": {
       "trigger": "minecraft:impossible"
     },
-    "Kriterium10": {
+    "Rosenstrauch10": {
       "trigger": "minecraft:impossible"
     },
-    "Kriterium11": {
+    "Rosenstrauch11": {
       "trigger": "minecraft:impossible"
     },
-    "Kriterium12": {
+    "Rosenstrauch12": {
       "trigger": "minecraft:impossible"
     }
   }

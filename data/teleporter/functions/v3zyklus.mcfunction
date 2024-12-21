@@ -41,6 +41,6 @@ execute as @e[type=minecraft:armor_stand,tag=EtiTeleP.3Teleporter] at @s run tag
 execute as @e[type=minecraft:armor_stand,tag=EtiTeleP.3Teleporter] at @s run scoreboard players set @a[distance=..2,gamemode=spectator,tag=!EtiTeleP.3Nachricht,scores={PZTeleP.3Nr=-2}] PZTeleP.3Nr -3
 
 # Um den Teleporter zu entfernen wirft man einen Teleporter in Form eines Rüstungsständer in die Nähe des Teleporters, so verschwindet er und man erhält ihn in dem Drop.
-execute at @e[type=minecraft:armor_stand,tag=EtiTeleP.3Teleporter] run data merge entity @e[distance=..3,type=minecraft:item,nbt={Item:{id:"minecraft:armor_stand",Count:1b,tag:{EigTeleP.3Teleporter:true} } },sort=nearest,limit=1] {Item:{Count:2b},Tags:["EtiTeleP.3Gegenstand"]}
+execute at @e[type=minecraft:armor_stand,tag=EtiTeleP.3Teleporter] run data merge entity @e[distance=..3,type=minecraft:item,nbt={Item:{id:"minecraft:armor_stand",count:1,components:{"minecraft:custom_data":{EigTeleP.3Teleporter:true} } } },sort=nearest,limit=1] {Item:{count:2},Tags:["EtiTeleP.3Gegenstand"]}
 execute at @e[type=minecraft:armor_stand,tag=EtiTeleP.3Teleporter] if entity @e[distance=..3,type=minecraft:item,tag=EtiTeleP.3Gegenstand] run fill ~-2 ~ ~-2 ~2 ~ ~2 minecraft:air replace
 execute as @e[type=minecraft:armor_stand,tag=EtiTeleP.3Teleporter] at @s if entity @e[distance=..3,type=minecraft:item,tag=EtiTeleP.3Gegenstand] run kill @s

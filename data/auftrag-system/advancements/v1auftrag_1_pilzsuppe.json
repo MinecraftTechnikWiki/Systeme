@@ -3,7 +3,7 @@
 	{
 		"icon":
 		{
-			"item":"minecraft:mushroom_stew"
+			"id":"minecraft:mushroom_stew"
 		},
 		"title":"Pilzige Angelegenheit!",
 		"frame":"task",
@@ -12,7 +12,7 @@
 	"parent":"auftrag-system:v1auftrag_1",
 	"criteria":
 	{
-		"Kriterium":
+		"Befehl":
 		{
 			"trigger":"minecraft:impossible"
 		}

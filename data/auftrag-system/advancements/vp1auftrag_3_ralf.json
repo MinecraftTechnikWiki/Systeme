@@ -3,7 +3,7 @@
 	{
 		"icon":
 		{
-			"item":"minecraft:shears"
+			"id":"minecraft:shears"
 		},
 		"title":"Sprich mit Ralf!",
 		"frame":"task",
@@ -12,7 +12,7 @@
 	"parent":"auftrag-system:vp1auftrag_3_schafe",
 	"criteria":
 	{
-		"Kriterium":
+		"Befehl":
 		{
 			"trigger":"minecraft:impossible"
 		}

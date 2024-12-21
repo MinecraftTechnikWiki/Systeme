@@ -3,7 +3,7 @@
 	{
 		"icon":
 		{
-			"item":"minecraft:mushroom_stew"
+			"id":"minecraft:mushroom_stew"
 		},
 		"title":"Handel!",
 		"frame":"goal",
@@ -12,7 +12,7 @@
 	"parent":"auftrag-system:v1auftrag_1_pilzsuppe",
 	"criteria":
 	{
-		"Kriterium":
+		"Befehl":
 		{
 			"trigger":"minecraft:impossible"
 		}

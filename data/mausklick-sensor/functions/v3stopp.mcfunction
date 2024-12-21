@@ -2,10 +2,8 @@
 scoreboard objectives remove PZMausKS.3Klick
 
 # Die Farbstoffe mit den speziellen Eigenschaften werden entfernt.
-clear @a minecraft:lime_dye{EigMausKS.3Alle:true}
-clear @a minecraft:orange_dye{EigMausKS.3Alle:true}
-clear @a minecraft:red_dye{EigMausKS.3Alle:true}
+clear @a *[minecraft:custom_data~{EigMausKS.3Alle:true}]
 
-# Falls die Farbstoffe auf den Boden geworfen wurden, erhalten sie ein Etikett und alle Objekte mit diesem, werden entfernt.
-tag @e[type=minecraft:item,nbt={Item:{tag:{EigMausKS.3Alle:true} } }] add EtiMausKS.3Alle
+# Falls die Farbstoffe auf den Boden geworfen wurden, werden sie entfernt. Ebenso werden alle Objekte mit dem Etikett entfernt.
+execute as @e[type=minecraft:item] if items entity @s contents *[minecraft:custom_data~{EigMausKS.3Alle:true}] run kill @s
 kill @e[tag=EtiMausKS.3Alle]

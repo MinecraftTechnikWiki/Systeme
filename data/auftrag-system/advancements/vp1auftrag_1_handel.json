@@ -3,7 +3,7 @@
   {
     "icon":
     {
-      "item":"minecraft:rose_bush"
+      "id":"minecraft:rose_bush"
     },
     "title":"Rosensträucher",
     "frame":"challenge",
@@ -11,7 +11,7 @@
   },
   "parent":"auftrag-system:vp1auftrag_1_rosenstrauch",
   "criteria": {
-    "Kriterium":
+    "Befehl":
 		{
 			"trigger":"minecraft:impossible"
 		}

@@ -2,7 +2,7 @@
 execute as @e[type=minecraft:item,tag=EtiSamS.2Alle,nbt={OnGround:true}] run data merge entity @s {NoGravity:true,Motion:[0.0d,0.0d,0.0d]}
 
 # Falls der Spieler die Spawn-Eier nicht gedroppt hat, sondern mit einem Rechtsklick die Kreatur erzeugt, wird ihm die Nachricht ausgegeben und die Kreatur wird entfernt.
-execute at @e[tag=EtiSamS.2KeinSammelEi] run tellraw @a[distance=..5] ["Sammel-System.2: ",{"text":"Droppe die Sammel-Eier mit der Taste Q!","bold":true}]
+execute at @e[tag=EtiSamS.2KeinSammelEi] run tellraw @a[distance=..5] ["Sammel-System.2:\n",{"text":"Droppe die Sammel-Eier mit der Taste Q!","color":"red","bold":true}]
 kill @e[tag=EtiSamS.2KeinSammelEi]
 
 # Wenn der Spieler ein Spawn-Ei droppt, sich aber ein Ei bereits in seiner unmittelbaren Nähe befindet, wird ihm ein Etikett gegeben um dann von ihm aus das geworfene Spawn-Ei zu entfernen. Er erhält daraufhin die Daten, wie viele Spieler bisher das Sammel-Ei gefunden haben.
@@ -22,8 +22,8 @@ execute as @a unless score @s PZSamS.2Nr = @s PZSamS.2Nr store result score @s P
 execute as @e[type=minecraft:item,tag=EtiSamS.2SammelEi] at @s if entity @p[distance=..2] run function sammel-system:v2sammeln
 
 # Wenn in der Nähe eines Sammel-Eis ein Spieler ist, der noch nicht das Etikett für alle Eier besitzt, sich aufhält, aber die maximale Anzahl besitzt, so erhalten alle Spieler die ebenfalls die Eier Sammeln die Nachricht, dass dieser Spieler alle Eier eingesammelt hat. Anschließend erhält er ein Etikett.
-execute at @e[type=minecraft:item,tag=EtiSamS.2SammelEi] as @p[distance=..2,tag=!EtiSamS.2MaxEierGefunden] if score @s PZSamS.2Anz = #VarSamS.2Max PZSamS.2Anz run tellraw @a[scores={PZSamS.2Anz=0..}] ["Sammel-System.2:\n",{"text":"Der Spieler ","bold":true},{"selector":"@s","color":"gold","bold":true},{"text":" hat alle ","bold":true},{"score":{"name":"#VarSamS.2Max","objective":"PZSamS.2Anz"},"color":"dark_purple","bold":true},{"text":" Sammel-Eier gefunden!","bold":true} ]
-execute at @e[type=minecraft:item,tag=EtiSamS.2SammelEi] as @p[distance=..2,tag=!EtiSamS.2MaxEierGefunden] if score @s PZSamS.2Anz = #VarSamS.2Max PZSamS.2Anz run tag @s add EtiSamS.2MaxEierGefunden
+execute at @e[type=minecraft:item,tag=EtiSamS.2SammelEi] as @p[distance=..2,tag=!EtiSamS.2MaxEierGefunden] if score @s PZSamS.2Anz = VarSamS.2Max PZSamS.2Anz run tellraw @a[scores={PZSamS.2Anz=0..}] ["Sammel-System.2:\n",{"text":"Der Spieler ","bold":true},{"selector":"@s","color":"gold","bold":true},{"text":" hat alle ","bold":true},{"score":{"name":"VarSamS.2Max","objective":"PZSamS.2Anz"},"color":"dark_purple","bold":true},{"text":" Sammel-Eier gefunden!","bold":true} ]
+execute at @e[type=minecraft:item,tag=EtiSamS.2SammelEi] as @p[distance=..2,tag=!EtiSamS.2MaxEierGefunden] if score @s PZSamS.2Anz = VarSamS.2Max PZSamS.2Anz run tag @s add EtiSamS.2MaxEierGefunden
 
 # Das durch die Sammeln-Funktion vergebene Etikett wird wieder entfernt, wenn der Spieler nicht mehr beim Ei ist.
 execute as @a[tag=EtiSamS.2BeimEi] at @s unless entity @e[distance=..2,type=minecraft:item,tag=EtiSamS.2SammelEi] run tag @s remove EtiSamS.2BeimEi

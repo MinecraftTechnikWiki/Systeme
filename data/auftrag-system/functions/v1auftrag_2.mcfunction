@@ -9,7 +9,7 @@ tellraw @p[distance=..3,tag=EtiAufS.1Erledigt] ["",{"text":"[1/1]","color":"gray
 execute if entity @p[distance=..3,tag=EtiAufS.1Erledigt] run data merge entity @e[type=minecraft:villager,tag=EtiAufS.1Bill,name=!"wahr",sort=nearest,limit=1] {CustomName:'{"text":"wahr","color":"green","bold":true}'}
 execute if entity @p[distance=..3,tag=EtiAufS.1Erledigt] run data merge entity @s[name="wahr"] {CustomName:'{"text":"falsch","color":"red","bold":true}'}
 playsound minecraft:entity.villager.yes master @p[distance=..3,tag=EtiAufS.1Erledigt] ~ ~ ~ 1 0.5 1
-give @p[distance=..3,tag=EtiAufS.1Erledigt] minecraft:emerald{EigAufS.1Alle:true} 1
+give @p[distance=..3,tag=EtiAufS.1Erledigt] minecraft:emerald[minecraft:custom_data={EigAufS.1Alle:true}] 1
 scoreboard players set @p[distance=..3,tag=EtiAufS.1Erledigt] PZAufS.1Auftrag 3
 scoreboard players set @p[distance=..3,tag=EtiAufS.1Erledigt] PZAufS.1Nachr 0
 tag @p[distance=..3,tag=EtiAufS.1Erledigt] remove EtiAufS.1Erledigt

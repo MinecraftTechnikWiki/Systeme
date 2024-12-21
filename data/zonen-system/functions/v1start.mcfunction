@@ -20,10 +20,10 @@ gamemode survival @a[distance=..15,gamemode=!survival]
 experience add @a[distance=..15] 30 levels
 
 # Spieler im Umkreis von 15 Blöcken erhalten zwei mal 16 Rüstungsständer, zum Platzieren von Kugel- und Kubus-Zonen.
-give @a[distance=..15] minecraft:armor_stand{EigZonS.1Alle:true,display:{Name:'{"text":"Kugel-Zone","color":"gold","bold":true}',Lore:['"Platziere den Rüstungsständer"','"um die Zone zu erzeugen"']},EntityTag:{Small:true,Marker:true,Invisible:true,NoGravity:true,CustomNameVisible:true,CustomName:'{"text":"-Zone","color":"gold","bold":true}',Tags:["EtiZonS.1Alle","EtiZonS.1Zone","EtiZonS.1Kugel"] } } 16
-give @a[distance=..15] minecraft:armor_stand{EigZonS.1Alle:true,display:{Name:'{"text":"Kubus-Zone","color":"gold","bold":true}',Lore:['"Platziere den Rüstungsständer"','"um die Zone zu erzeugen"']},EntityTag:{Small:true,Marker:true,Invisible:true,NoGravity:true,CustomNameVisible:true,CustomName:'{"text":"-Zone","color":"gold","bold":true}',Tags:["EtiZonS.1Alle","EtiZonS.1Zone","EtiZonS.1Kubus"] } } 16
+give @a[distance=..15] minecraft:armor_stand[minecraft:entity_data={CustomName:'{"text":"-Zone","color":"gold","bold":true}',CustomNameVisible:true,Invisible:true,Marker:true,NoGravity:true,Small:true,Tags:["EtiZonS.1Alle","EtiZonS.1Zone","EtiZonS.1Kugel"],id:"minecraft:armor_stand"},minecraft:lore=['"Platziere den Rüstungsständer"','"um die Zone zu erzeugen"'],minecraft:custom_name='{"text":"Kugel-Zone","color":"gold","bold":true}',minecraft:custom_data={EigZonS.1Alle:true}] 16
+give @a[distance=..15] minecraft:armor_stand[minecraft:entity_data={CustomName:'{"text":"-Zone","color":"gold","bold":true}',CustomNameVisible:true,Invisible:true,Marker:true,NoGravity:true,Small:true,Tags:["EtiZonS.1Alle","EtiZonS.1Zone","EtiZonS.1Kubus"],id:"minecraft:armor_stand"},minecraft:lore=['"Platziere den Rüstungsständer"','"um die Zone zu erzeugen"'],minecraft:custom_name='{"text":"Kubus-Zone","color":"gold","bold":true}',minecraft:custom_data={EigZonS.1Alle:true}] 16
 
-# Es wird eine Partikelwolke erzeugt, an deren Position ein Schild aufgestellt wird. Das wird benötigt um den Zonen-Namen zusammen zu fügen und der Zone schlussendlich übergeben zu können.
+# Es wird ein Markierer erzeugt, an dessen Position ein Schild aufgestellt wird. Das wird benötigt um den Zonen-Namen zusammen zu fügen und der Zone schlussendlich übergeben zu können.
 summon minecraft:marker ~ ~1 ~ {Tags:["EtiZonS.1Alle","EtiZonS.1Schild"]}
 execute at @e[tag=EtiZonS.1Schild] run setblock ~ ~ ~ minecraft:oak_sign replace
 
