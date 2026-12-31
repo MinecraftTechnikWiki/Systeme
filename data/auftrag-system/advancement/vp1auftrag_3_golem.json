@@ -1,21 +1,23 @@
 {
-	"display":
-	{
-		"icon":
-		{
-			"id":"minecraft:shield"
-		},
-		"title":"Starke Verteidigung!",
-		"frame":"goal",
-		"description":"Der Eisengolem marschiert!"
-	},
-	"parent":"auftrag-system:vp1auftrag_3_lage",
+  "parent": "auftrag-system:vp1auftrag_3_lage",
+  "display": {
+    "icon": {
+      "id": "minecraft:shield"
+    },
+    "title": "Starke Verteidigung!",
+    "description": "Der Eisengolem marschiert!",
+    "frame": "goal"
+  },
   "criteria": {
     "Eisengolem": {
       "trigger": "minecraft:summoned_entity",
       "conditions": {
         "entity": {
-          "type": "minecraft:iron_golem"
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:iron_golem"
+          }
         }
       }
     }

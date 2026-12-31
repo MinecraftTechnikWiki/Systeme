@@ -1,15 +1,12 @@
 {
-  "parent":"auftrag-system:vp1auftrag_1",
+  "parent": "auftrag-system:vp1auftrag_1",
   "criteria": {
     "Rosenstrauch": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
-        "player": [],
         "items": [
           {
-            "items": [
-              "minecraft:rose_bush"
-            ]
+            "items": "minecraft:rose_bush"
           }
         ]
       }
@@ -19,4 +16,3 @@
     "function": "auftrag-system:vp1auftrag_1_rosenstrauch"
   }
 }
-
